@@ -20,6 +20,8 @@ If a player picks up a new item from the ground the item will go into the backpa
 1. The item will top off any stacks in the player's inventory before checking the backpack.
 2. Then the item will be put into the backpack if any matching items are already stored.
 3. If no items from the backpack match the picked up item, it goes into the player's inventory as normal.
+4. If the player's inventory is full then the item will will go into the backpack.
+5. When the inventory and backpack are both full the item cannot be picked up.
 
 Holding CTRL + Clicking an item in the inventory will store that item into any equipped backpacks. CTRL + Clicking a backpack will move the selected item into the inventory, similar to Shift Clicking a stack of items in a chest.
 
