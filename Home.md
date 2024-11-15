@@ -79,7 +79,10 @@ Backpacks that have been placed can be interacted with in unique ways to retriev
 
 This mod is made possible by leveraging the new Data Components added in 1.20.5. By using commands you're able to turn any item into a backpack, lunch box, quiver or vial. As a general rule, the items that can be inserted into these cannot be items not allowed in shulker boxes or items that have another trait. Later in the wiki when I say "holds all kinds of items", refer to this. Here are examples how to give a player a diamond that acts like the various storage types. Be aware that items already with unique functions like buckets or vanilla bundles might not work correctly with these components attached. 
 
-As example, we will use the give command. To add data components to items, follow the item's id with square brackets. Inside the brackets is where you will write the components like this `/give @p minecraft:diamond[beansbackpacks:bundle={size:4,sound:"HARD"}]`. All traits have a optional `sound` field that determines the sound of inserting/removing items. The options for sounds are: `HARD`, `SOFT`, `VWOOMP`, `CRUNCH`, and `CLAY`. With the field excluded from the command the sound will default to `HARD`
+As example, we will use the give command. To add data components to items, follow the item's id with square brackets. Inside the brackets is where you will write the components like this: <br>
+`/give @p minecraft:diamond[beansbackpacks:bundle={size:4,sound:"HARD"}]`.
+
+All traits have a optional `sound` field that determines the sound of inserting/removing items. The options for sounds are: `HARD`, `SOFT`, `VWOOMP`, `CRUNCH`, and `CLAY`. With the field excluded from the command the sound will default to `HARD`
 
 ### `beansbackpacks:bundle` 
 **Fields:** `size`, `sound`
