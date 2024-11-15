@@ -81,47 +81,47 @@ This mod is made possible by leveraging the new Data Components added in 1.20.5.
 
 As example, we will use the give command. To add data components to items, follow the item's id with square brackets. Inside the brackets is where you will write the components like this `/give @p minecraft:diamond[beansbackpacks:bundle={size:4,sound:"HARD"}]`. All traits have a optional `sound` field that determines the sound of inserting/removing items. The options for sounds are: `HARD`, `SOFT`, `VWOOMP`, `CRUNCH`, and `CLAY`. With the field excluded from the command the sound will default to `HARD`
 
-### `bundle` 
+### `beansbackpacks:bundle` 
 **Fields:** `size`, `sound`
 
 The bundle traits holds all kinds of items. The `size` field determines how many weighted stacks can be stored. One weighted stack can equal either 64 Cobblestone, 16 Ender Pearls, 32 Seeds and 8 Eggs, or 1 Iron Sword. 
 
-### `lunch` 
+### `beansbackpacks:lunch` 
 **Fields:** `size`, `sound`
 
 Holds only items with the `minecraft:food` component. Right clicking while holding this item will begin consuming the item selected with the scroll wheel in the inventory.
 
-### `alchemy` 
+### `beansbackpacks:alchemy` 
 **Fields:** `size`, `sound`
 
 Holds Potions, Water Bottles, Honey Bottles, and Milk Buckets. Right clicking while holding this item with a Potion selected will immediately use the Potion and grant the player the effects while destroying the Glass Bottle instead of returning it. Selecting a Water Bottle will extinguish the player while consuming the Glass Bottle. Selecting a Honey Bottle will immediately fill the player's hunger while \**you guessed it*\* consuming the Glass Bottle. And finally, using a Milk Bucket will remove any effects the player has **but** will return the Empty Bucket to the player's inventory.
 
-### `quiver` 
+### `beansbackpacks:quiver` 
 **Fields:** `size`, `sound`
 
 Holds Arrows. With the Quiver trait equipped in the offhand, a Bow or Crossbow will search for it and use any arrows stored inside. Quivers store their items as traditional slots instead of weighted stacks, meaning if the field `size` was 2, only 1 Tipped Arrow of Splashing and 1 Spectral Arrow would fill up the quiver and only 63 more Tipped Arrow of Splashing and 63 more Spectral Arrows would fit. Just like if a chest had 2 slots. By attaching the `equipable={slots:"body"}` component to the item as well means the quiver can be equipped and the arrows can be accessed while in that slot.
 
-### `chest` 
+### `beansbackpacks:chest` 
 **Fields:** `rows`, `columns`, `sound`
 
 Holds all kinds of items. CTRL + Clicking the Chest item will open a menu where you can move items to and from it's inventory and the screen you accessed the menu from. Releasing CTRL will hide the chest's menu until CTRL is pressed again.
 
-### `bulk` 
+### `beansbackpacks:bulk` 
 **Fields:** `size`, `sound`
 
 Holds all kinds of items while the `size` field multiplies the item's stack size by that amount. Items can have different components but all item ids must match to be stored in this container.
 
-### `experience` 
+### `beansbackpacks:experience` 
 **Fields:** `size`, `sound`
 
 Holds experience points. `size` determines how many total levels can be held but when storing and retrieving XP, the amount will be taken as points and not levels. For example 7 Levels is 91 total points, but 26 Levels is 997 points. To get to level 27 you'd need 92 points or 7 Levels and a point.
 
-### `bucket` 
+### `beansbackpacks:bucket` 
 **Fields:** `size`, `sound`
 
 Holds fluids. `size` determines how many Buckets it can hold. Collecting fluids with bottles or smaller increments than a whole bucket will drain a portion of a bucket.
 
-### `battery` 
+### `beansbackpacks:battery` 
 **Fields:** `size`, `speed`, `sound`
 
 \*\****WORK IN PROGRESS***** Holds energy and a single item. Placing an item inside of the battery will begin to transfer energy from the battery to the item. Although I think this is a great idea for Mod Packs, the charging mechanic needs to be implemented for each unique mod. Because of that, this trait unstable in it's current state. If a mod is not supported, the battery will discharge while the stored item does not take any charge.
