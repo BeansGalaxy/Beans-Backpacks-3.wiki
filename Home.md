@@ -35,7 +35,7 @@ The Lunch Box uses the bundles controls except can only store edible items. Whil
 
 The Alchemist's Bag builds off the Lunch Box's functionality but instead of Food it stores Potions. Right Clicking instantly uses the potion, granting the player the full effect while destroying the glass bottle in the process. Effectively it turns regular potions into self-use splash potions at the cost of glass. 
 
-While potions are the focus of this item, you can instantly consume honey bottles or store Milk Buckets to instantly clear any status effects. Using a Milk Bucket returns the bucket to the player and does not destroy it.
+While potions are the focus of this item, you can instantly consume Honey Bottles, extinguish yourself with a Water Bottle or store Milk Buckets to instantly clear any status effects. Using a Milk Bucket returns the bucket to the player and does not destroy it.
 
 ### Quiver
 
