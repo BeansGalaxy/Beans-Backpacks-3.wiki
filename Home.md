@@ -129,6 +129,23 @@ Holds fluids. `size` determines how many Buckets it can hold. Collecting fluids 
 
 \*\****WORK IN PROGRESS***** Holds energy and a single item. Placing an item inside of the battery will begin to transfer energy from the battery to the item. Although I think this is a great idea for Mod Packs, the charging mechanic needs to be implemented for each unique mod. Because of that, this trait unstable in it's current state. If a mod is not supported, the battery will discharge while the stored item does not take any charge.
 
+## Other Components
+
+### `beansbackpacks:placeable`
+**Fields:** `model`, `sound`
+
+When attached to an item, right clicking will place it down as an entity. If a trait is present then the entity will be converted into a backpack with functionality unique to that trait such as opening a menu when right clicked. The `model` field optionally takes a reference to a [.json item model](https://minecraft.wiki/w/Model#Item_models). Models are saved in a Resource Pack under the file path `assets/[namespace]/models/backpack/`. The `sound` field determines what the entity will sound like when damaged, destroyed, or placed
+
+
+### `beansbackpacks:equipable`
+**Fields:** `slots`, `model`, `trait_removable`
+
+The equipable component allows for any item to be worn in the slot determined by the `slots` field. The option for slots are
+
+| *name*          | "feet" |  "legs"  |  "chest"   | "head" |    "armor"     | "body" |   "torso"      | "offhand" |    "at_ready"    |
+|-----------------|--------|----------|------------|--------|----------------|--------|----------------|-----------|------------------|
+| ***equipment*** | boots  | leggings | chestplate | helmet | any armor slot |  back  | chest and back |  offhand  | back and offhand |
+
 ## References
 
 wiki WIP
