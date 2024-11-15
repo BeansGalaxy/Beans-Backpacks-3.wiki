@@ -10,7 +10,7 @@ This mod introduces many new bundle-like items that all build off of the improve
 
 Bundles can now be dyed similar to leather armor. While holding an item in your inventory's cursor and right clicking a bundle will insert that item into it's inventory. Right clicking again with an empty cursor will take an item out. Scrolling with the mouse wheel will change the selected item you want to interact with.
 
-Left Clicking a bundle picks it up like a normal item. Right clicking another item while holding a bundle will store that other item. Right click + dragging a bundle will pick up all the items you drag over, similarly, left click + dragging will place an item from the bundle in every empty slot you drag over. Holding CTRL + Q will drop an item from the bundle's inventory. 
+Left Clicking a bundle picks it up like a normal item. Right clicking another item while holding a bundle will store that other item. Right click + dragging a bundle will pick up all the items you drag over, similarly, left click + dragging will place an item from the bundle in every empty slot you drag over. Holding CTRL + Q will drop the selected item stack from the bundle's inventory. 
 
 ### Backpacks (Bundle-Like Equipables)
 
@@ -51,9 +51,9 @@ The Bulk Storage uses similar controls to the bundle items, however, it can only
 
 ### Chest
 
-The Chest Storage is not in the default game but is accessible through commands and data-packs. The Chest Storage uses the same drag mechanics as bundles, but the items are accessed differently through the inventory. CTRL + Clicking the item opens it's inventory, where items can be inserted, removed, and arranged like a vanilla container. Clicking outside of the screen closes the menu. 
+The Chest Storage is not in the default game but is accessible through commands and data-packs. The Chest Storage uses the same drag mechanics as bundles, but the items are accessed differently through the inventory. CTRL + Clicking the item opens it's inventory, where items can be inserted, removed, and arranged like a vanilla container. Letting go of CTRL hides the Chest's Storage so you can see the menu of the previous container, Hold CTRL again to pull back up the container. When right-clicking with a Chest Storage item your inventory will open with the chest storage ready but hidden.
 
-The Chest Storage is experimental for now and has no plans to be implemented into the default mod. Due to the customizability of the mod through data-packs, this storage option was included to give mod-pack creators the choice to change the default bundle-like mechanics of Backpacks into a more familiar backpack mod.
+The Chest Storage is experimental for now and has no plans to be implemented into the default mod. To play with it use the command `/give @p minecraft:item[beansbackapcks:chest={rows:2,columns,2}]` to give yourself a item with a 2x2 Chest Storage. Due to the customizability of the mod through data-packs, this storage option was included to give mod-pack creators the choice to change the default bundle-like mechanics of Backpacks into a more familiar backpack mod.
 
 ### Bucket
 
@@ -71,9 +71,60 @@ By default the Vial o' Enchanting stores 21 Levels. Using an empty vial while a 
 
 Finally we have the battery. This storage holds energy and can be charged and discharged while using tech mods. Clicking a item onto this storage will insert it and begin charging it. For now each tech mod's battery needs to be individually implemented to support charging with this storage and that is incomplete as of now, thus, this storage is not in the default game.
 
+## Placed Backpacks
+
+Backpacks that have been placed can be interacted with in unique ways to retrieve their items. The default Backpacks open a menu similar to the tooltip you see when hovering over the item in the inventory. Whit the menu open you can use your mouse to move the items between the Backpack and your hotbar. 
+
 # Technical Overview
 
-wiki WIP
+This mod is made possible by leveraging the new Data Components added in 1.20.5. By using commands you're able to turn any item into a backpack, lunch box, quiver or vial. As a general rule, the items that can be inserted into these cannot be items not allowed in shulker boxes or items that have another trait. Later in the wiki when I say "holds all kinds of items", refer to this. Here are examples how to give a player a diamond that acts like the various storage types. Be aware that items already with unique functions like buckets or vanilla bundles might not work correctly with these components attached. 
+
+As example, we will use the give command. To add data components to items, follow the item's id with square brackets. Inside the brackets is where you will write the components like this `/give @p minecraft:diamond[beansbackpacks:bundle={size:4,sound:"HARD"}]`. All traits have a optional `sound` field that determines the sound of inserting/removing items. The options for sounds are: `HARD`, `SOFT`, `VWOOMP`, `CRUNCH`, and `CLAY`. With the field excluded from the command the sound will default to `HARD`
+
+### `bundle` 
+**Fields:** `size`, `sound`
+
+The bundle traits holds all kinds of items. The `size` field determines how many weighted stacks can be stored. One weighted stack can equal either 64 Cobblestone, 16 Ender Pearls, 32 Seeds and 8 Eggs, or 1 Iron Sword. 
+
+### `lunch` 
+**Fields:** `size`, `sound`
+
+Holds only items with the `minecraft:food` component. Right clicking while holding this item will begin consuming the item selected with the scroll wheel in the inventory.
+
+### `alchemy` 
+**Fields:** `size`, `sound`
+
+Holds Potions, Water Bottles, Honey Bottles, and Milk Buckets. Right clicking while holding this item with a Potion selected will immediately use the Potion and grant the player the effects while destroying the Glass Bottle instead of returning it. Selecting a Water Bottle will extinguish the player while consuming the Glass Bottle. Selecting a Honey Bottle will immediately fill the player's hunger while \**you guessed it*\* consuming the Glass Bottle. And finally, using a Milk Bucket will remove any effects the player has **but** will return the Empty Bucket to the player's inventory.
+
+### `quiver` 
+**Fields:** `size`, `sound`
+
+Holds Arrows. With the Quiver trait equipped in the offhand, a Bow or Crossbow will search for it and use any arrows stored inside. Quivers store their items as traditional slots instead of weighted stacks, meaning if the field `size` was 2, only 1 Tipped Arrow of Splashing and 1 Spectral Arrow would fill up the quiver and only 63 more Tipped Arrow of Splashing and 63 more Spectral Arrows would fit. Just like if a chest had 2 slots. By attaching the `equipable={slots:"body"}` component to the item as well means the quiver can be equipped and the arrows can be accessed while in that slot.
+
+### `chest` 
+**Fields:** `rows`, `columns`, `sound`
+
+Holds all kinds of items. CTRL + Clicking the Chest item will open a menu where you can move items to and from it's inventory and the screen you accessed the menu from. Releasing CTRL will hide the chest's menu until CTRL is pressed again.
+
+### `bulk` 
+**Fields:** `size`, `sound`
+
+Holds all kinds of items while the `size` field multiplies the item's stack size by that amount. Items can have different components but all item ids must match to be stored in this container.
+
+### `experience` 
+**Fields:** `size`, `sound`
+
+Holds experience points. `size` determines how many total levels can be held but when storing and retrieving XP, the amount will be taken as points and not levels. For example 7 Levels is 91 total points, but 26 Levels is 997 points. To get to level 27 you'd need 92 points or 7 Levels and a point.
+
+### `bucket` 
+**Fields:** `size`, `sound`
+
+Holds fluids. `size` determines how many Buckets it can hold. Collecting fluids with bottles or smaller increments than a whole bucket will drain a portion of a bucket.
+
+### `battery` 
+**Fields:** `size`, `speed`, `sound`
+
+\*\****WORK IN PROGRESS***** Holds energy and a single item. Placing an item inside of the battery will begin to transfer energy from the battery to the item. Although I think this is a great idea for Mod Packs, the charging mechanic needs to be implemented for each unique mod. Because of that, this trait unstable in it's current state. If a mod is not supported, the battery will discharge while the stored item does not take any charge.
 
 ## References
 
