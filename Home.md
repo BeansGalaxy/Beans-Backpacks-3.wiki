@@ -178,7 +178,142 @@ This predicate tests if the item has the `lunch` trait and is currently being us
 
 ## References
 
-wiki WIP
+References are where all of the data driven aspects of this mod come together. The `beansbackpacks:reference` Component holds a reference to a .json file which declares a; Trait Component, Equipable Component, Placeable Comonent, and Attribute Modifiers Component. This section brings all of the prior technical aspects of the mod into one. Play around with the commands and understand how to write Traits, Equipable, and Placeable Components first before beginning this section. Its a doosy...
+
+The Reference Component is simply written as `[beansbackpacks:reference="namespace:example"]` 
+
+`namespace:example` would reference the .json file at `data/namespace/trait_ids/example.json` where all the information about the reference is stored. Inside of that file we need to now describe the Trait, Equipable, Placeable, and Attribute Components.
+
+### Traits
+
+Traits are written similar to how they are seen in the /give command with a few key differences. Since we are specifically looking for a trait, there's no need for the `beansbackpacks:` prefix. Also instead of an `=` to begin the fields, we'll use `:`. Here are examples of the bundle, chest, and bucket traits.
+
+
+<table>
+<thead><tr>
+<th class="tg-0lax">Chest</th>
+<th class="tg-0lax">Bundle</th>
+<th class="tg-0lax">Bucket</th>
+</tr>
+</thead>
+<tbody><tr><td>
+
+```json
+
+  "chest": {
+    "rows": 3,
+    "columns": 9
+  }
+
+```
+
+</td><td>
+
+```json
+
+  "bundle": {
+    "size": 3,
+    "sound": "crunch"
+  }
+
+```
+
+</td><td>
+
+```json
+
+  "bucket": {
+    "size": 3
+  }
+```
+</td></tr></tbody></table>
+
+
+### Equipable
+
+What better place to wear this chest than our chest? Next we'll add an Equipable Component to the reference. 
+
+```json
+
+  "equipable": {
+    "slots": "chest"
+  }
+
+```
+
+### Placeable
+
+```json
+
+  "placeable": {
+    "model": "namespace:item_model"
+  }
+
+```
+
+### Attribute Modifiers
+
+Modifiers are something we have not covered yet. They are a vanilla feature responsible for Armor Protection, Weapon Damage, Health, and able to change a mobs Scale, Speed, or Gravity. You can read more about them on [The Minecraft Wiki](https://minecraft.wiki/w/Attribute). In our case lets make the player feel like they're on the moon by decreasing Gravity by half, and adding to the distance they can safely fall from.
+
+```json
+
+  "modifiers": [
+    {
+      "type": "generic.gravity",
+      "amount": -0.5,
+      "slot": "feet",
+      "id": "namespace:example_modifier",
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "generic.safe_fall_distance",
+      "amount": 4,
+      "slot": "feet",
+      "id": "rose_boot_step",
+      "operation": "add_value"
+    }
+  ]
+
+```
+
+To finish and save our reference we'll save it to `data/namespace/trait_ids/example.json`. The final file should look something like this once it's all together.
+
+```json
+
+{
+  "chest": {
+    "rows": 3,
+    "columns": 9
+  },
+  "equipable": {
+    "slots": "chest"
+  },
+  "placeable": {
+    "model": "namespace:item_model"
+  },
+  "modifiers": [
+    {
+      "type": "generic.gravity",
+      "amount": -0.5,
+      "slot": "chest",
+      "id": "example_modifier",
+      "operation": "add_multiplied_base"
+    },
+    {
+      "type": "generic.safe_fall_distance",
+      "amount": 4,
+      "slot": "chest",
+      "id": "example_modifier",
+      "operation": "add_value"
+    }
+  ]
+}
+
+```
+
+Running the command `/give @p iron_ingot[beansbackapcks:reference="namespace:example"]` will give us an Iron Ingot that once equiped in the Chestplate Slot will grant us moon-like gravity and will be able to hold a chest's worth of items while being placeable as an entity... phew. Take a look at [the built-in trait_ids](https://github.com/BeansGalaxy/Beans-Backpacks-3/tree/master/common/src/main/resources/data/beansbackpacks/trait_ids) that are responsible for all the items added by the mod. `rose_boots.json` and `gold_backpack.json` are great examples to *reference* if you need help.
+
+If by chance you'd like to modify existing values, just create a .json file with a matching name and file path in your data-pack to override it.
 
 ## Ender Items
 
