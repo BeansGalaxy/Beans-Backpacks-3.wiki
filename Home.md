@@ -162,7 +162,19 @@ And the final field `trait_removable` is a simple `:true` or `:false` which dete
 
 ## Item Model Predicates
 
-wiki WIP
+Both the Equipable and Placeable Components leverage Item Models to allow for customization. [Item Model Predicates](https://minecraft.wiki/w/Tutorials/Models#Item_predicates) is an advanced way to modify the item's model under specific conditions. The Minecraft Wiki has a full list of vanilla conditions you can check out [HERE](https://minecraft.wiki/w/Tutorials/Models#Item_predicates), and this mod adds a few we'll go over now.
+
+### `"fullness"`
+
+This predicate measures the amount of storage used. `0` being completely empty, and `1` being completely full. As soon as an item is stored the scale begins at `0.1`, the climbs to `1` the closer to full it gets.
+
+### `"no_gui"`
+
+This predicate tests the whether the item is being rendered from inside a GUI, Item Frame or on the ground. `0` if it is and `1` if it's not. Similar to how Spyglasses and Tridents are rendered as a 2D Object in the inventory, but as a 3D Model in a player's hand. Although Spyglasses and Tridents are hardcoded into the game, in their case `1` would display their model and `0` would display as an item.
+
+### `"eating"`
+
+This predicate tests if the item has the `lunch` trait and is currently being used. Use the value `1` for when it's being eaten from and `0` if not.
 
 ## References
 
