@@ -142,9 +142,9 @@ When attached to an item, right clicking will place it down as an entity. If a t
 
 The equipable component allows for any item to be worn in the slot determined by the `slots` field. For example if I wanted the item to be equipable in the boots slot, the component would look like `[beansbackpacks:equipable={slots:"feet"}]` The option for slots are:
 
-| *name*          | "feet" |  "legs"  |  "chest"   | "head" |    "armor"     | "body" |    "torso"     | "offhand" |    "at_ready"    |
-|-----------------|--------|----------|------------|--------|----------------|--------|----------------|-----------|------------------|
-| ***equipment*** | boots  | leggings | chestplate | helmet | any armor slot |  back  | chest and back |  offhand  | back and offhand |
+| *name*          | "feet" |  "legs"  |  "chest"   | "head" |    "armor"     | "body" |    "torso"     |
+|-----------------|--------|----------|------------|--------|----------------|--------|----------------|
+| ***equipment*** | boots  | leggings | chestplate | helmet | any armor slot |  back  | chest and back |
 
 The next field `model` is more complex compared to placeable's model but similar. We need to point the correct .json item model to the correct limb then conditions. Continuing with the boots example above, we can attach models to each leg by writing: <br>
 `{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}`
@@ -153,16 +153,12 @@ The next field `model` is more complex compared to placeable's model but similar
 |------------|--------|---------|-----------|------------|-----------|------------|--------|
 | ***limb*** |  Head  |  Torso  | Left Arm  | Right Arm  | Left Leg  | Right Leg  | **Note Below* |
 
-\*The selector "`back`" attaches the model to the same place as "`body`" but has some conditions. With a chestplate equipped the model moves backwards by 1 pixel. While crouching the model moves downwards by one pixel.
+\*The selector "`back`" attaches the model to the same place as "`body`" but has some conditions. With a chestplate equipped, the model moves up and backwards by 1 pixel. While the player is crouching, the model moves downwards by one pixel.
 
-Now that we've attached left_model.json to the left leg and right_model.json to the right leg, we'll write the conditions that must be met to display them. The conditions are only curious what slot does the item have to be in for these models to display and use the same names as the `slots` field above. For the models to appear while equipped in the boots slot, we'll surround the previous string with: <br>
-`{feet: --- }`
+Completing the `model` field to display the models on both legs while equipped in the boots slot should look like this: <br>
+`[beansbackpacks:equipable={slots:"feet",model:{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}}]`
 
-Completing the `model` field to display the models on both leg while equipped in the boots slot should look like this: <br>
-`[beansbackpacks:equipable={slots:"feet",model:{feet:{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}}}]`
-
-And the final field `trait_removable` is a simple `:true` or `:false` which determines if the item can be unequipped while any trait is not empty. If set to false, then the item cannot be unequipped until the trait is completely emptied. If excluded from the command this will default to false.
-
+And the final field `trait_removable` is a simple `:true` or `:false` which determines if the item can be unequipped if it also has a trait currently storing anything. If set to true, the item will control like a bundle where right click inserts items. By default it is set to false and the item will need to be placed in the slot to be controlled with left or right click.
 
 ## References
 
