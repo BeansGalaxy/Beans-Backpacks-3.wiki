@@ -319,4 +319,9 @@ If by chance you'd like to modify existing values, just create a .json file with
 
 ## Ender Items
 
-wiki WIP
+Ender items allow for traits to be accessed globally. All Ender Items referencing the same trait and created by the same player will access the same inventory. Similar to Ender Chests, but your friend could access your items if you create one and give it to them. By default, the Empty Ender Pouch works like a bundle and references the `trait_id` "`vanilla_bundle`". The `beansbackpacks:bundle` item references the exact same `vanilla_bundle.json` but because of the component and being on the `beansbackapcks:ender_pouch` item, the inventory is synced between all Ender Pouches with the matching component. 
+
+Lets walk though an example to make this more clear. The Lunch Box item holds 2 stacks of edible items because it references the Trait ID `beansbackpacks:lunchbox`. Running this give command will give the player an Empty Ender Pouch item which references that same Trait ID that the Lunch Box references. <br>
+`/give @a beansbackpacks:empty_ender_pouch[beansbackpacks:empty_ender="beansbackpacks:lunch_box"]` 
+
+The Empty Ender Pouch item we've just created can now see the Traits of the reference. In order to point it to any data like Item Stacks or Fluid Amounts we'll also need a player to specify where that data is. Right-Clicking the item while holding it will create an entry for your player and allow you to start using the Ender Pouch just like the Lunch Box. Unlike the other Components in this mod, `beansbackpacks:empty_ender` only works while on the Empty Ender Pouch Item. 
