@@ -276,6 +276,8 @@ Modifiers are something we have not covered yet. They are a vanilla feature resp
 
 ```
 
+### Using The Reference
+
 To finish and save our reference we'll save it to `data/namespace/trait_ids/example.json`. The final file should look something like this once it's all together.
 
 ```json
