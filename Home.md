@@ -146,7 +146,7 @@ The equipable component allows for any item to be worn in the slot determined by
 |-----------------|--------|----------|------------|--------|----------------|--------|----------------|
 | ***equipment*** | boots  | leggings | chestplate | helmet | any armor slot |  back  | chest and back |
 
-The next field `model` is more complex compared to placeable's model but similar. We need to point the correct .json item model to the correct limb then conditions. Continuing with the boots example above, we can attach models to each leg by writing: <br>
+The next field `model` is more complex compared to placeable's model but similar. We need to attach the correct [.json item model](https://minecraft.wiki/w/Model#Item_models) to the correct limb. Continuing with the boots example above, we can attach models to each leg by writing: <br>
 `{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}`
 
 | *name*     | "head" | "body" | "leftArm" | "RightArm" | "leftLeg" | "rightLeg" | "back" |
@@ -159,6 +159,10 @@ Completing the `model` field to display the models on both legs while equipped i
 `[beansbackpacks:equipable={slots:"feet",model:{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}}]`
 
 And the final field `trait_removable` is a simple `:true` or `:false` which determines if the item can be unequipped if it also has a trait currently storing anything. If set to true, the item will control like a bundle where right click inserts items. By default it is set to false and the item will need to be placed in the slot to be controlled with left or right click.
+
+## Item Model Predicates
+
+wiki WIP
 
 ## References
 
