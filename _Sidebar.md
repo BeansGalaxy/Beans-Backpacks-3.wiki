@@ -1,11 +1,11 @@
 <h3>Basic Overview<h3>
 <h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
-<a href="Basic-Overview#other-storage-types"> &nsbp &nsbp &nsbp &nsbp Inventory Controls </a> <br>
-<a href="Basic-Overview#other-storage-types">&nsbp;&nsbp;&nsbp;&nsbp; Inventory Controls </a> <br>
+<a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
+<a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
 </h3></details>
 <h3><details><summary><a href="Basic-Overview#other-storage-types">Other Storage Types</a></summary>
-<a href="Basic-Overview#other-storage-types">&nsbp;&nsbp;&nsbp;&nsbp; Inventory Controls </a> <br>
-<a href="Basic-Overview#other-storage-types">&nsbp;&nsbp;&nsbp;&nsbp; Inventory Controls </a> <br>
+<a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
+<a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
 </h3></details>
 <hr><h3>Tecnical Overview<h3>
 <h3><details><summary><a href="Data-Components">Data Components</a></summary>
