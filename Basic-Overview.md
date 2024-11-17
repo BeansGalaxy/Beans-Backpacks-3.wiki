@@ -39,7 +39,7 @@ While potions are the focus of this item, you can instantly consume Honey Bottle
 
 The Quiver handles much differently than most bundle items. Firstly it only stores arrows (As expected). Using a Bow/Crossbow with the quiver equipped in either the offhand or body slot will pull arrows from the quiver. Although the Quiver is equipment, the controls are similar to the Bundles and not the Backpacks. It can also be un-equipped from the inventory at any time whether it's storing arrows or not.
 
-# Other Storage Types
+<h1 align="center">Other Storage Types</h1>
 
 These are additional containers that function much differently than the previous Bundle-Backpack items. Most simmilarly is the bulk storage so we will start there.
 
