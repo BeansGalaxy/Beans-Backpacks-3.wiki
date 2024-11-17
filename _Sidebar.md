@@ -1,5 +1,4 @@
-<h3>Basic Overview<h3>
-<h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
+<h1>Basic Overview<h1><h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
 </h3></details>
