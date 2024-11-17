@@ -47,12 +47,6 @@ These are additional containers that function much differently than the previous
 
 The Bulk Storage uses similar controls to the bundle items, however, it can only store one kind of item. Item dragging, CTRL + Q, and other functionality is all the same.
 
-### Chest
-
-The Chest Storage is not in the default game but is accessible through commands and data-packs. The Chest Storage uses the same drag mechanics as bundles, but the items are accessed differently through the inventory. CTRL + Clicking the item opens it's inventory, where items can be inserted, removed, and arranged like a vanilla container. Letting go of CTRL hides the Chest's Storage so you can see the menu of the previous container, Hold CTRL again to pull back up the container. When right-clicking with a Chest Storage item your inventory will open with the chest storage ready but hidden.
-
-The Chest Storage is experimental for now and has no plans to be implemented into the default mod. To play with it use the command `/give @p minecraft:item[beansbackapcks:chest={rows:2,columns,2}]` to give yourself a item with a 2x2 Chest Storage. Due to the customizability of the mod through data-packs, this storage option was included to give mod-pack creators the choice to change the default bundle-like mechanics of Backpacks into a more familiar backpack mod.
-
 ### Bucket
 
 The Netherite Bucket holds multiple buckets in a single item. In the inventory, using a Netherite Bucket on a bottle or bucket will fill the Bucket or Clicking a bottle/bucket on the Netherite Bucket will do the same. Empty buckets/bottles will drain the Netherite Bucket.
