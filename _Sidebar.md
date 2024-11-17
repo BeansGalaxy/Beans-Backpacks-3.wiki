@@ -1,4 +1,5 @@
-<h3>Basic Overview<h3>
+### [Home](https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki)
+<hr><h3>Basic Overview<h3>
 <h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
 <a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
 <a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
