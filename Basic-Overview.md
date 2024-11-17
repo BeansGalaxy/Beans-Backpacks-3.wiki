@@ -1,5 +1,3 @@
-introduction
-
 # Bundle-Like Items
 
 This mod introduces many new bundle-like items that all build off of the improved bundle mechanics. Lets introduce you to the overhauled bundle first.
