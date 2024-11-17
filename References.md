@@ -1,4 +1,6 @@
-References are where all of the data driven aspects of this mod come together. The `beansbackpacks:reference` Component holds a reference to a .json file which declares a; Trait Component, Equipable Component, Placeable Comonent, and Attribute Modifiers Component. This section brings all of the prior technical aspects of the mod into one. Play around with the commands and understand how to write Traits, Equipable, and Placeable Components first before beginning this section. Its a doosy...
+References are where all of the data driven aspects of this mod come together. The `beansbackpacks:reference` Component holds a reference to a .json file which declares a; Trait Component, Equipable Component, Placeable Comonent, and Attribute Modifiers Component. 
+
+This section brings all of the prior technical aspects of the mod into one. Play around with the commands and understand how to write Traits, Equipable, and Placeable Components first before beginning this section. Its a doosy...
 
 # Creating A Reference
 
