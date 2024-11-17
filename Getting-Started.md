@@ -8,7 +8,7 @@ Bundles can now be dyed similar to leather armor. While holding an item in your 
 
 Left Clicking a bundle picks it up like a normal item. Right clicking another item while holding a bundle will store that other item. Right click + dragging a bundle will pick up all the items you drag over, similarly, left click + dragging will place an item from the bundle in every empty slot you drag over. Holding CTRL + Q will drop the selected item stack from the bundle's inventory. 
 
-## Backpacks (Bundle-Like Equipables)
+## Backpacks
 
 Backpacks cannot be taken off from the inventory while storing items. This gives us a use for Left Click since it otherwise will not be used. If a backpack can be equipped in any armor/body slot then the controls will be completely changed. Left Click now takes the full stack of the selected item and Right Click splits the stack in half, similar to how a default slot would work.
 
