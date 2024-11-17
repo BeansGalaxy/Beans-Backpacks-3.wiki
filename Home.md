@@ -138,7 +138,7 @@ When attached to an item, right clicking will place it down as an entity. If a t
 
 
 ### `beansbackpacks:equipable`
-**Fields:** `slots`, `model`, `trait_removable`
+**Fields:** `slots`, `model`, `trait_removable`, `sound_event`
 
 The equipable component allows for any item to be worn in the slot determined by the `slots` field. For example if I wanted the item to be equipable in the boots slot, the component would look like `[beansbackpacks:equipable={slots:"feet"}]` The option for slots are:
 
@@ -155,10 +155,12 @@ The next field `model` is more complex compared to placeable's model but similar
 
 \*The selector "`back`" attaches the model to the same place as "`body`" but has some conditions. With a chestplate equipped, the model moves up and backwards by 1 pixel. While the player is crouching, the model moves downwards by one pixel.
 
-Completing the `model` field to display the models on both legs while equipped in the boots slot should look like this: <br>
-`[beansbackpacks:equipable={slots:"feet",model:{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}}]`
+`trait_removable` is a simple `:true` or `:false` which determines if the item can be unequipped if it also has a trait currently storing anything. If set to true, the item will control like a bundle where right click inserts items. By default it is set to false and the item will need to be placed in the slot to be controlled with left or right click.
 
-And the final field `trait_removable` is a simple `:true` or `:false` which determines if the item can be unequipped if it also has a trait currently storing anything. If set to true, the item will control like a bundle where right click inserts items. By default it is set to false and the item will need to be placed in the slot to be controlled with left or right click.
+Finally the field `sound_event` optionally asks for a reference to an in game sound to play once the item is equipped. The best way to test in-game sounds would be to run the `/playsound` command. If `sound_event` is excluded, there will be no sound when the item is equipped.
+
+After filling out each field to display the models on both legs while equipped in the boots slot and play an equip sound should look like this: <br>
+`[beansbackpacks:equipable={slots:"feet",model:{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"},sound_event:"example:sound"}]`
 
 ## Item Model Predicates
 
