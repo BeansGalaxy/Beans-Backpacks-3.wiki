@@ -1,5 +1,7 @@
 <h3><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3>Basic Overview<h3>
+<h3><details><summary><a href="Getting-Started">Getting Started</a></summary>
+</h3></details>
 <h3><details><summary><a href="Getting-Started#bundle-like-storage">Bundle-Like Storage</a></summary>
 <a href="Getting-Started#other-storage-types"> Inventory Controls </a> <br>
 <a href="Getting-Started#other-storage-types"> Inventory Controls </a> <br>
