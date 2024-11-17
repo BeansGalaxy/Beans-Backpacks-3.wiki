@@ -1,5 +1,5 @@
 introduction
 
-# Traits
+# What are Traits?
 
 # Other Components
