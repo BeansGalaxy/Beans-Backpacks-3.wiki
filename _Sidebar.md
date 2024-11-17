@@ -12,6 +12,7 @@
 <h3><details><summary><a href="Data-Components">Data Components</a></summary>
 <a href="Data-Components#what-are-traits">What are Trait?</a> <br>
 <a href="Data-Components#other-components">Other Components</a> <br>
+<a href="Data-Components#item-model-predicates">Item Model Predicates</a> <br>
 </h3></details>
 <h3><details><summary><a href="References">References</a></summary>
 <a href="References#creating-a-reference">Creating a Reference</a> <br>
