@@ -1,8 +1,8 @@
 <h3 align="center"><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3 align="center">Basic Overview<h3>
-<h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
-<a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
-<a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
+<h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></h3></summary>
+<h3 align="center"><a href="Basic-Overview#other-storage-types"> Inventory Controls </a></h3> <br>
+<h3 align="center"><a href="Basic-Overview#other-storage-types"> Inventory Controls </a></h3> <br>
 </h3></details>
 <h3><details><summary><a href="Basic-Overview#other-storage-types">Other Storage Types</a></summary>
 <a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
