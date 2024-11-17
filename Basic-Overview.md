@@ -21,6 +21,8 @@ If a player picks up a new item from the ground the item will go into the backpa
 
 Holding CTRL + Clicking an item in the inventory will store that item into any equipped backpacks. CTRL + Clicking a backpack will move the selected item into the inventory, similar to Shift Clicking a stack of items in a chest.
 
+Holding CTRL + Right Clicking a block will place an equipped Backpack into the world. Right Clicking the entity will open a menu where you can move items with your cursor to and from your hotbar. CTRL + Right Clicking the Backpack in the world will equip it back to the slot.
+
 The Bundle & Backpack controls are universal with few exceptions for all bundle-like items. Assume all these controls are the same unless otherwise stated.
 
 ### Lunch Box
@@ -62,7 +64,3 @@ Right clicking the Netherite Bucket on a block or cauldron will work as expected
 Right Clicking with the Vial o' Enchanting removes experience from the player if empty, then returns that experience once clicked when filled. The amount of XP that is stores may be misleading since the more levels a player has, the slower it is to reach the next level. 
 
 By default the Vial o' Enchanting stores 21 Levels. Using an empty vial while a player has 30 Levels, the vial will be completely full and the player will be left with 27 Levels. If a player with no experience uses that full vial, they will be brought to 21 Levels as expected.
-
-## Placed Backpacks
-
-Backpacks that have been placed can be interacted with in unique ways to retrieve their items. The default Backpacks open a menu similar to the tooltip you see when hovering over the item in the inventory. Whit the menu open you can use your mouse to move the items between the Backpack and your hotbar. 
