@@ -59,5 +59,4 @@ Right Clicking with the Vial o' Enchanting removes experience from the player if
 
 By default the Vial o' Enchanting stores 21 Levels. Using an empty vial while a player has 30 Levels, the vial will be completely full and the player will be left with 27 Levels. If a player with no experience uses that full vial, they will be brought to 21 Levels as expected.
 
-<h1 align="right">Tecnical Overview</h1>
-<h3 align="right"><a href="">Data Components</a></h3>
+<h3 align="right">Tecnical Overview<br><a href="">Data Components</a></h3>
