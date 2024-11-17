@@ -6,7 +6,7 @@ This section brings all of the prior technical aspects of the mod into one. Play
 
 The Reference Component is simply written as `[beansbackpacks:reference="namespace:example"]` 
 
-`namespace:example` would reference the .json file at `data/namespace/trait_ids/example.json` where all the information about the reference is stored. Inside of that file we need to now describe the Trait, Equipable, Placeable, and Attribute Components.
+`namespace:example` would reference a .json file at `data/namespace/trait_ids/example.json` where all the information about the reference is stored. Inside of that file we need to now describe the Trait, Equipable, Placeable, and Attribute Components.
 
 ### Traits
 
