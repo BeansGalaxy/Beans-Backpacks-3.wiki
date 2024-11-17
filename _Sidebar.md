@@ -3,7 +3,7 @@
 <h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></h3></summary>
 <h3 align="center"><a href="Basic-Overview#other-storage-types"> Inventory Controls </a></h3> <br>
 <h3 align="center"><a href="Basic-Overview#other-storage-types"> Inventory Controls </a></h3> <br>
-</h3></details>
+</details>
 <h3><details><summary><a href="Basic-Overview#other-storage-types">Other Storage Types</a></summary>
 <a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
 <a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
