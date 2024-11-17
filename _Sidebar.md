@@ -4,7 +4,7 @@
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
 </h3></details>
 <h3><details><summary><a href="Basic-Overview#other-storage-types">Other Storage Types</a></summary>
-<a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
+<a href="Basic-Overview#other-storage-types" style="margin-left: 15px;">Inventory Controls</a> <br>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
 </h3></details>
 <hr><h3>Tecnical Overview<h3>
