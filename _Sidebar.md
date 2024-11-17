@@ -3,12 +3,16 @@
 <h3><details><summary><a href="Getting-Started">Getting Started</a></summary>
 </h3></details>
 <h3><details><summary><a href="Getting-Started#bundle-like-storage">Bundle-Like Storage</a></summary>
-<a href="Getting-Started#other-storage-types"> Inventory Controls </a> <br>
-<a href="Getting-Started#other-storage-types"> Inventory Controls </a> <br>
+<a href="Getting-Started#bundles"> Bundles </a> <br>
+<a href="Getting-Started#backpacks"> Backpacks </a> <br>
+<a href="Getting-Started#lunch-box"> Lunch Box </a> <br>
+<a href="Getting-Started#alchemy"> Alchemy </a> <br>
+<a href="Getting-Started#quiver"> Quiver </a>
 </h3></details>
 <h3><details><summary><a href="Getting-Started#other-storage-types">Other Storage Types</a></summary>
-<a href="Getting-Started#other-storage-types"> Inventory Controls </a> <br>
-<a href="Getting-Started#other-storage-types"> Inventory Controls </a> <br>
+<a href="Getting-Started#bulk"> Bulk </a> <br>
+<a href="Getting-Started#fluids"> Fluids </a> <br>
+<a href="Getting-Started#experience"> Experience </a> <br>
 </h3></details>
 <hr><h3>Tecnical Overview<h3>
 <h3><details><summary><a href="Data-Components">Data Components</a></summary>
