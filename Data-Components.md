@@ -133,3 +133,5 @@ This predicate tests the whether the item is being rendered from inside a GUI, I
 ### `"eating"`
 
 This predicate tests if the item has the `lunch` trait and is currently being used. Use the value `1` for when it's being eaten from and `0` if not.
+
+<h3 align="right">Tecnical Overview<br><a href="References">References</a></h3>
