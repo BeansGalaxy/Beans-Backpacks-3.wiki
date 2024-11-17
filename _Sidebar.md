@@ -1,8 +1,8 @@
-<h3><p style="text-align:center">Basic Overview<p><h3>
-<h4><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
+<h3 class="centered">Basic Overview<h3>
+<h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
-</h4></details>
+</h3></details>
 <h3><details><summary><a href="Basic-Overview#other-storage-types">Other Storage Types</a></summary>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
 <a href="Basic-Overview#other-storage-types">Inventory Controls</a> <br>
