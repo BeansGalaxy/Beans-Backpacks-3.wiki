@@ -1,4 +1,4 @@
-### [Home](https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki)
+<h3 align="center"><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3 align="center">Basic Overview<h3>
 <h3><details><summary><a href="Basic-Overview#bundle-like-items">Bundle-Like Storage</a></summary>
 <a href="Basic-Overview#other-storage-types"> Inventory Controls </a> <br>
