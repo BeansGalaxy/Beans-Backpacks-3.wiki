@@ -1,3 +1,17 @@
+Opening your inventory you'll see a few extra slots. At the bottom of the Inventory you'll see 3 new slots. The 2 on the left are the Tool Slots, and the one on the right is an Utility Slot. Above the Shield Slot is our last new slot, the Back Slot. Lets go over what each of these slots can do.
+
+## Tool Slots
+
+Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in this slot. With those slots filled, attack a block. The slots will cycle through the tools you have and equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Tool Slots, but this can be upgraded.
+
+## Utility Slots
+
+Utility Slots serve to free up space on your hotbar for a weapon or special tools that go everywhere you go. The Utility Slot is activated by pressing Grave <code>`</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing grave again will unequip it and return the hotbar to the slot you had it last.
+
+## Back Slot
+
+This slot holds the new Backpacks. Equipping the backpack here lets you start interacting with it's inventory. Holding CTRL + Right Clicking a block will place the Backpack into the world as a entity. From there you can open a menu by right clicking or re-equip it to the Back Slot with CTRL + Right Click. Backpacks and Bundles have many more complexities that looking good so continue reading to learn about each item in the mod.
+
 <h1>Bundle-Like Storage</h1>
 
 This mod introduces many new bundle-like items that all build off of the improved bundle mechanics. Lets introduce you to the overhauled bundle first.
