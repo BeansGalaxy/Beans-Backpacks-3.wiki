@@ -1,12 +1,12 @@
 Opening your inventory you'll see a few extra slots. At the bottom of the Inventory you'll see 3 new slots. The 2 on the left are the Tool Slots, and the one on the right is an Utility Slot. Above the Shield Slot is our last new slot, the Back Slot. Lets go over what each of these slots can do.
 
-## Tool Slots
+## Tool Belt
 
 Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in this slot. With those slots filled, attack a block. The slots will cycle through the tools you have and equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Tool Slots, but this can be upgraded.
 
-## Utility Slots
+## Shorthand
 
-Utility Slots serve to free up space on your hotbar for a weapon or special tools that go everywhere you go. The Utility Slot is activated by pressing Grave <code>`</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing grave again will unequip it and return the hotbar to the slot you had it last.
+The Shorthand serves to free up space on your hotbar for a weapon or special tool that goes everywhere you go. The Shorthand is activated by pressing <code>\`\~</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing <code>\`\~</code> again will unequip it and return the hotbar to the slot you had it last.
 
 ## Back Slot
 
