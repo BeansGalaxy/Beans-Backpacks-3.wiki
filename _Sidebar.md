@@ -27,3 +27,7 @@
 <a href="References#creating-a-reference">Creating a Reference</a> <br>
 <a href="References#ender-traits">Ender Traits</a> <br>
 </h3></details>
+<h3><details><summary><a href="Shorthand-Slots">Shorthand Slots</a></summary>
+<a href="Shorthand-Slots#attributes">Attributes</a> <br>
+<a href="Shorthand-Slots#registry">Registry</a> <br>
+</h3></details>
