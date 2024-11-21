@@ -16,6 +16,5 @@ To play around with these attributes you can use the command: <br> `/attribute @
 
 These also work with give commands and this mod's [Reference](References) system. **Both attributes cannot add to a value larger than 8.** If they to sum to larger than 8, then the Tool Belt will be reduced to accommodate for the Shorthand Slots. 
 
-## Register Items
-
+## Registry
 WIP
