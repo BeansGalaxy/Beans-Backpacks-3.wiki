@@ -12,6 +12,6 @@ As I hinted at earlier, the sizes of the Tool Belt and Shorthand can be modified
 
 ### `beansbackpacks:player.shorthand` modifies the Shorthand Slots
 
-To play around with these attributes you can use the command `/attribute @p beansbackpacks:player.shorthand base set ` to change the player's base attribute. These also work with give commands and this mod's [Reference](#References) system.
+To play around with these attributes you can use the command `/attribute @p beansbackpacks:player.shorthand base set ` to change the player's base attribute. These also work with give commands and this mod's [Reference](References) system.
 
 ## Registry
