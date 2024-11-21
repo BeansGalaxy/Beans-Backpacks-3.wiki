@@ -1,8 +1,8 @@
 <h3><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3>Basic Overview<h3>
 <h3><details><summary><a href="Getting-Started">Getting Started</a></summary>
-<a href="Getting-Started#tool-slots"> Tool Slots </a> <br>
-<a href="Getting-Started#utility-slots"> Utility Slots </a> <br>
+<a href="Getting-Started#tool-belt"> Tool Belt </a> <br>
+<a href="Getting-Started#shorthand"> Shorthand </a> <br>
 <a href="Getting-Started#back-slot"> Back Slot </a> <br>
 </h3></details>
 <h3><details><summary><a href="Getting-Started#bundle-like-storage">Bundle-Like Storage</a></summary>
