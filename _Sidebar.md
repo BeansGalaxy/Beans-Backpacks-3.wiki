@@ -27,7 +27,7 @@
 <a href="References#creating-a-reference">Creating a Reference</a> <br>
 <a href="References#ender-traits">Ender Traits</a> <br>
 </h3></details>
-<h3><details><summary><a href="Shorthand-&-Tool-Bar">Shorthand & Tool Bar</a></summary>
-<a href="Shorthand-&-Tool-Bar#attributes">Attributes</a> <br>
-<a href="Shorthand-&-Tool-Bar#registry">Registry</a> <br>
+<h3><details><summary><a href="Shorthand-&-Tool-Belt">Shorthand & Tool Belt</a></summary>
+<a href="Shorthand-&-Tool-Belt#attributes">Attributes</a> <br>
+<a href="Shorthand-&-Tool-Belt#registry">Registry</a> <br>
 </h3></details>
