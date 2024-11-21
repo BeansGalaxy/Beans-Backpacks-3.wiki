@@ -18,3 +18,6 @@ These also work with give commands and this mod's [Reference](References) system
 
 ## Registry
 WIP
+
+
+<h3 align="right">Basic Overview<br><a href="Getting-Started">Getting Started</a></h3>
