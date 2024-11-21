@@ -45,9 +45,9 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 <a href="References#creating-a-reference"> Creating a Reference</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="References#ender-traits"> Ender Traits </a>
 </ddd>
-<dd><h3><a href="Shorthand-&-Tool-Bar"> Shorthand & Tool Bar</a></h3></dd>
+<dd><h3><a href="Shorthand-&-Tool-Belt"> Shorthand & Tool Belt</a></h3></dd>
 <ddd>
-<a href="Shorthand-&-Tool-Bar#attributes"> Attributes</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Shorthand-&-Tool-Bar#registry"> Registry </a>
+<a href="Shorthand-&-Tool-Belt#attributes"> Attributes</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Shorthand-&-Tool-Belt#registry"> Registry </a>
 </ddd>
 </dl>
