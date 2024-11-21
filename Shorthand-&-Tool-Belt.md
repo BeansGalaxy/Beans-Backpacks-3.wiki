@@ -12,7 +12,9 @@ As I hinted at earlier, the sizes of the Tool Belt and Shorthand can be modified
 
 ### `beansbackpacks:player.shorthand` modifies the Shorthand Slots
 
-To play around with these attributes you can use the command `/attribute @p beansbackpacks:player.tool_belt base set <value>` to change the player's default Tool Belt size. These also work with give commands and this mod's [Reference](References) system. **Both attributes cannot add to a value larger than 8.** If they to sum to larger than 8, then the Tool Belt will be reduced to accommodate for the Shorthand Slots. 
+To play around with these attributes you can use the command: <br> `/attribute @p beansbackpacks:player.tool_belt base set <value>`
+
+These also work with give commands and this mod's [Reference](References) system. **Both attributes cannot add to a value larger than 8.** If they to sum to larger than 8, then the Tool Belt will be reduced to accommodate for the Shorthand Slots. 
 
 ## Registry
 
