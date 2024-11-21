@@ -43,4 +43,9 @@ This mod was made with customizability in mind. All aspects of the Bundles and B
 <a href="References#creating-a-reference"> Creating a Reference</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="References#ender-traits"> Ender Traits </a>
 </ddd>
+<dd><h3><a href="Shorthand-Slots"> Shorthand Slots</a></h3></dd>
+<ddd>
+<a href="Shorthand-Slots#attributes"> Attributes</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Shorthand-Slots#registry"> Registry </a>
+</ddd>
 </dl>
