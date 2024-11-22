@@ -10,7 +10,7 @@ The Shorthand serves to free up space on your hotbar for a weapon or special too
 
 ## Back Slot
 
-This slot holds the new Backpacks. Equipping the backpack here lets you start interacting with it's inventory. Holding CTRL + Right Clicking a block will place the Backpack into the world as a entity. From there you can open a menu by right clicking or re-equip it to the Back Slot with CTRL + Right Click. Backpacks and Bundles have many more complexities that looking good so continue reading to learn about each item in the mod.
+This slot holds the new Backpacks. Equipping the backpack here lets you start interacting with it's inventory. Holding CTRL + Right Clicking a block will place the Backpack into the world as a entity. From there you can open a menu by right clicking or re-equip it to the Back Slot with CTRL + Right Click. Backpacks and Bundles have many more complexities than just looking good so continue reading to learn about each item in the mod.
 
 <h1>Bundle-Like Storage</h1>
 
