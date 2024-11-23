@@ -57,13 +57,19 @@ Holds fluids. `size` determines how many Buckets it can hold. Collecting fluids 
 # Other Components
 
 ### `beansbackpacks:placeable`
-**Fields:** `model`, `sound`
+**Fields:** `custom_model`/`backpack_texture`, `sound`
 
-When attached to an item, right clicking will place it down as an entity. If a trait is present then the entity will be converted into a backpack with functionality unique to that trait such as opening a menu when right clicked. The `model` field optionally takes a reference to a [.json item model](https://minecraft.wiki/w/Model#Item_models). Models are saved in a Resource Pack under the file path `assets/[namespace]/models/backpack/`. The `sound` field determines what the entity will sound like when damaged, destroyed, or placed
+When attached to an item, right clicking will place it down as an entity. If a trait is present then the entity will be converted into a backpack with functionality unique to that trait such as opening a menu when right clicked. The `custom_model` & `backpack_texture` fields determine the appearance of the backpack. Either one or none of them can be present at a time, if none are included then no model will be provided.
+
+`custom_model` takes a reference to a [.json item model](https://minecraft.wiki/w/Model#Item_models). Models are saved in a Resource Pack under the file path `assets/[namespace]/models/backpack/`. If I were to reference the file `assets/namespace/models/backpack/example.json`, the custom model field would look like `custom_model: "namespace:backpack/example"`. 
+
+`backpack_texture` takes a reference to a .png texture. The texture given will re-skin the default backpack model and display trims if any are present. If the texture I want to use is located at `assets/namespace/textures/backpack/example.json`, I would write `backpack_texture: "namespace:backpack/example"`
+
+The `sound` field determines what the entity will sound like when damaged, destroyed, or placed
 
 
 ### `beansbackpacks:equipable`
-**Fields:** `slots`, `model`, `trait_removable`, `sound_event`
+**Fields:** `slots`, `equipment_model`/`backpack_texture`, `trait_removable`, `sound_event`
 
 The equipable component allows for any item to be worn in the slot determined by the `slots` field. For example if I wanted the item to be equipable in the boots slot, the component would look like `[beansbackpacks:equipable={slots:"feet"}]` The option for slots are:
 
@@ -71,7 +77,7 @@ The equipable component allows for any item to be worn in the slot determined by
 |-----------------|--------|----------|------------|--------|----------------|--------|----------------|
 | ***equipment*** | boots  | leggings | chestplate | helmet | any armor slot |  back  | chest and back |
 
-The next field `model` is more complex compared to placeable's model but similar. We need to attach the correct [.json item model](https://minecraft.wiki/w/Model#Item_models) to the correct limb. Continuing with the boots example above, we can attach models to each leg by writing: <br>
+The next fields `equipment_model` & `backpack_texture` again determine the appearance of the equipment. `backpack_texture` is written the same as it is in the placeable component, but `equipment_model` is similar but more complex than `custom_model`. We need to attach the correct [.json item model](https://minecraft.wiki/w/Model#Item_models) to the correct limb. Continuing with the boots example above, we can attach models to each leg by writing: <br>
 `{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}`
 
 | *name*     | "head" | "body" | "leftArm" | "RightArm" | "leftLeg" | "rightLeg" | "back" |
