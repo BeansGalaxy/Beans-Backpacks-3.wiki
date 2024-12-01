@@ -14,7 +14,7 @@ This slots is where you equip and control the Backpacks. With a Backpack in this
 
 Holding CTRL while clicking the Backpack instantly pulls it into your inventory, alternatively, clicking a slot from the inventory will move it to your Backpack (similar to holding shift in a chest). You can also press Q to drop items and right-click to split stacks. The Backpack should feel like an extended slot and can be controlled just like you would expect.
 
-<h1>Backpacks</h1>
+<h1>Using Backpacks</h1>
 
 Backpacks are meant to be an extension of the inventory without making vanilla systems like Chest Boats or Shulkers obsolete. Many of the world-to-inventory interactions tie in together with the backpack to hopefully help keep loot (or clutter) separate from the important items.
 
