@@ -5,6 +5,11 @@
 <a href="Getting-Started#shorthand"> Shorthand </a> <br>
 <a href="Getting-Started#back-slot"> Back Slot </a> <br>
 </h3></details>
+<h3><details><summary><a href="Getting-Started#backpacks">Backpacks</a></summary>
+<a href="Getting-Started#the-inventory"> The Inventory </a> <br>
+<a href="Getting-Started#placement"> Placement </a> <br>
+<a href="Getting-Started#others-equipment"> Other's Equipment </a> <br>
+</h3></details>
 <h3><details><summary><a href="Getting-Started#bundle-like-storage">Bundle-Like Storage</a></summary>
 <a href="Getting-Started#bundles"> Bundles </a> <br>
 <a href="Getting-Started#backpacks"> Backpacks </a> <br>
