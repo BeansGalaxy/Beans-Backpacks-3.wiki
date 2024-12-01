@@ -17,6 +17,12 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 <a href="Getting-Started#shorthand"> Shorthand</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#back-slot"> Back Slot</a>
 </ddd>
+<dd><h3><a href="Getting-Started#using-backpacks"> Using Backpacks </h3></dd>
+<ddd>
+<a href="Getting-Started#the-inventory"> The Inventory</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Getting-Started#placement"> Placement</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Getting-Started#others-equipment"> Other's Equipment</a>
+</ddd>
 <dd><h3><a href="Getting-Started#bundle-like-storage"> Bundle-Like Storage </a></h3></dd>
 <ddd>
 <a href="Getting-Started#bundles"> Bundles</a>&nbsp;&nbsp;<a> | </a>&nbsp;
