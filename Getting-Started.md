@@ -10,38 +10,39 @@ The Shorthand serves to free up space on your hotbar for a weapon or special too
 
 ## Back Slot
 
-This slot holds the new Backpacks. Equipping the backpack here lets you start interacting with it's inventory. Holding CTRL + Right Clicking a block will place the Backpack into the world as a entity. From there you can open a menu by right clicking or re-equip it to the Back Slot with CTRL + Right Click. 
+This slots is where you equip and control the Backpacks. With a Backpack in this slot, the slot now becomes your entry and exit to it's inventory. Click while holding an item in your cursor and that item will be stored. With a few items in the Backpack you can scroll the mouse wheel to select any specific item you might need, then just click to take it out.
 
-Looking in the keybinds, you might see "**Instant Place-Pickup**". This key will preform CTRL (*Place & Pickup*) + Right Click instantly. The default Place & Pickup feels more natural but transferring from more common backpack mod, the controls may be a little jarring. Bind this key to anything on the keyboard to have a more familiar feel to controlling these backpacks.
+Holding CTRL while clicking the Backpack instantly pulls it into your inventory, alternatively, clicking a slot from the inventory will move it to your Backpack (similar to holding shift in a chest). You can also press Q to drop items and right-click to split stacks. The Backpack should feel like an extended slot and can be controlled just like you would expect.
 
-The Backpacks and Bundles have many more complexities than just controls (*and looking good*) so continue reading to learn about each item in the mod.
+<h1>Backpacks</h1>
+
+Backpacks are meant to be an extension of the inventory without making vanilla systems like Chest Boats or Shulkers obsolete. Many of the world-to-inventory interactions tie in together with the backpack to hopefully help keep loot (or clutter) separate from the important items.
+
+## The Inventory
+
+In the early game, the inventory is quickly filled up by plants, crops, or mob drops. By putting a item in the Backpack it sets a sort of whitelist on the inventory. First it fills up any stacks you might be using in the inventory, then if the item is already present in the Backpack it'll store itself there. If your inventory is completely filled, the item will get put into your Backpack. 
+
+While looting dungeons or trial chambers you might come across loot that you wont need until you get home. Hold CTRL while clicking on an item to move it directly to the Backpack. 
+
+## Placement
+
+While you fill up your backpack you wont be able to take it out of the Back Slot with items inside. Hold CTRL while Right-Clicking a block to set the backpack down into the world. From here you can Right Click to open a GUI and move things between your Hotbar and the Backpack or place the Backpack on top of a Hopper to do the work for you. Hold CTRL to pick the Backpack back up and equip it again.
+
+CTRL is the hotkey used for all the interactions with the Backpack but this can be changed in the Key Bind Options. By default it assumes the key bound to Sprint (CTRL). You can change this hotkey independently depending on if you're using the Backpack in menus or the world. You might also see "**Instant Place-Pickup**". This key will preform CTRL (*Place & Pickup*) + Right Click instantly. The default Place & Pickup feels more natural but transferring from more common backpack mod, the controls may be a little jarring. Bind this key to anything on the keyboard to have a more familiar feel to controlling these backpacks.
+
+## Other's Equipment
+
+Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with the Backpack you have on. While it's hanging from the Armor Stand you can right click the Backpack to open it's menu. The same goes for players too. Right Clicking on a Player's back while they have a Backpack equipped will open it and you can help them reach their items (or steal them if you're quick).
 
 <h1>Bundle-Like Storage</h1>
 
-This mod introduces many new bundle-like items that all build off of the improved bundle mechanics. Lets introduce you to the overhauled bundle first.
+This mod introduces many new bundle-like items that all build off of the improved bundle mechanics. We'll start with the overhauled bundle first and work our way to the more unique items.
 
 ## Bundles
 
 Bundles can now be dyed similar to leather armor. While holding an item in your inventory's cursor and right clicking a bundle will insert that item into it's inventory. Right clicking again with an empty cursor will take an item out. Scrolling with the mouse wheel will change the selected item you want to interact with.
 
 Left Clicking a bundle picks it up like a normal item. Right clicking another item while holding a bundle will store that other item. Right click + dragging a bundle will pick up all the items you drag over, similarly, left click + dragging will place an item from the bundle in every empty slot you drag over. Holding CTRL + Q will drop the selected item stack from the bundle's inventory. 
-
-## Backpacks
-
-Backpacks cannot be taken off from the inventory while storing items. This gives us a use for Left Click since it otherwise will not be used. If a backpack can be equipped in any armor/body slot then the controls will be completely changed. Left Click now takes the full stack of the selected item and Right Click splits the stack in half, similar to how a default slot would work.
-
-If a player picks up a new item from the ground the item will go into the backpack if a few conditions are met. 
-1. The item will top off any stacks in the player's inventory before checking the backpack.
-2. Then the item will be put into the backpack if any matching items are already stored.
-3. If no items from the backpack match the picked up item, it goes into the player's inventory as normal.
-4. If the player's inventory is full then the item will will go into the backpack.
-5. When the inventory and backpack are both full the item cannot be picked up.
-
-Holding CTRL + Clicking an item in the inventory will store that item into any equipped backpacks. CTRL + Clicking a backpack will move the selected item into the inventory, similar to Shift Clicking a stack of items in a chest.
-
-Holding CTRL + Right Clicking a block will place an equipped Backpack into the world. Right Clicking the entity will open a menu where you can move items with your cursor to and from your hotbar. CTRL + Right Clicking the Backpack in the world will equip it back to the slot.
-
-The Bundle & Backpack controls are universal with few exceptions for all bundle-like items. Assume all these controls are the same unless otherwise stated.
 
 ## Lunch Box
 
