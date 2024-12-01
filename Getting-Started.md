@@ -4,6 +4,8 @@ Opening your inventory you'll see a few extra slots. At the bottom of the Invent
 
 Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in this slot. With those slots filled, attack a block. The slots will cycle through the tools you have and equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Tool Slots, but this can be upgraded.
 
+In the bottom right corner of the screen you'll see the suggested tool to Tool Belt plans to use. The Tool Belt will not suggest a tool with 1 remaining durability, since these tools are not as heavily monitored if they were in the hotbar. This can be changed in the Config though with the setting `tool_belt_break_items`. The Tool Belt does not check for Silk Touch or Fortune so tools like that are better off in the Shorthand. 
+
 ## Shorthand
 
 The Shorthand serves to free up space on your hotbar for a weapon or special tool that goes everywhere you go. The Shorthand is activated by pressing <code>\`\~</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing <code>\`\~</code> again will unequip it and return the hotbar to the slot you had it last.
