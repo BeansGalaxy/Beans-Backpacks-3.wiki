@@ -36,3 +36,8 @@
 <a href="Shorthand-&-Tool-Belt#attributes">Attributes</a> <br>
 <a href="Shorthand-&-Tool-Belt#registry">Registry</a> <br>
 </h3></details>
+<h3><details><summary><a href="Config-Options">Config Options</a></summary>
+<a href="Config-Options#client">Client</a> <br>
+<a href="Config-Options#common">Common</a> <br>
+<a href="Config-Options#traits-registry">Traits Registry</a> <br>
+</h3></details>
