@@ -58,4 +58,10 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 <a href="Shorthand-&-Tool-Belt#attributes"> Attributes</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Shorthand-&-Tool-Belt#registry"> Registry </a>
 </ddd>
+<dd><h3><a href="Config-Options"> Config Options</a></h3></dd>
+<ddd>
+<a href="Config-Options#client"> Client</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Config-Options#common"> Common</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Config-Options#trait-registry"> Trait Registry</a>
+</ddd>
 </dl>
