@@ -50,4 +50,4 @@ On death, will the player retain the items in the Shorthand.
 
 # Trait Registry
 
-Mod WIP: for now you can register Trait References using data packs but I have plans to implement a more global system with config later.
+Mod WIP: for now you can register <a href="References">Trait References</a> using data packs but I have plans to implement a more global system with config later.
