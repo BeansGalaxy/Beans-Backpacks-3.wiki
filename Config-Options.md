@@ -18,7 +18,7 @@ If an item registered in this list is equipped in the Chestplate Slot, the Backp
 
 *Default:* `minecraft:elytra`
 
-# Common
+# Server & Singleplayer
 
 ## Shorthand & Tool Belt
 
