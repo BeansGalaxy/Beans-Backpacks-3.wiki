@@ -37,8 +37,8 @@
 <a href="Shorthand-&-Tool-Belt#registry">Registry</a> <br>
 </h3></details>
 <h3><details><summary><a href="Config-Options">Config Options</a></summary>
-<a href="Config-Options#client">Client</a> <br>
 <a href="Config-Options#server--singleplayer">Server & Singleplayer</a> <br>
+<a href="Config-Options#client">Client</a> <br>
 <a href="Config-Options#trait-registry">Trait Registry</a> <br>
 <a href="Config-Options#features">Features</a> <br>
 </h3></details>
