@@ -60,8 +60,8 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 </ddd>
 <dd><h3><a href="Config-Options"> Config Options</a></h3></dd>
 <ddd>
+<a href="Config-Options#server--singleplayer"> Server & Singleplayer</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Config-Options#client"> Client</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Config-Options#common"> Server & Singleplayer</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Config-Options#trait-registry"> Trait Registry</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Config-Options#features">Features</a>
 </ddd>
