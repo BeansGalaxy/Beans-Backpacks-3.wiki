@@ -6,6 +6,13 @@ Determines if the Shorthand HUD element will be near the hotbar like how the off
 **Choices:** `NEAR_CENTER`, `FAR_CORNER` <br>
 *Default:* `NEAR_CENTER`
 
+### `tool_belt_hud_visibility` <br>
+By default, when looking at a block the Tool Belt will display the suggested tool it finds to mine that block. Setting this to `SELECTED` will 
+hide the suggestions and only display the Tool Belt HUD when a Tool Belt tool is selected. When set to `HIDDEN` the Tool Belt will never show.
+
+**Choices:** `CONTEXT`, `SELECTED`, `HIDDEN` <br>
+*Default:* `CONTEXT`
+
 ### `elytra_model_equipment` <br>
 If an item registered in this list is equipped in the Chestplate Slot, the Backpack also equipped will be positioned to display better with the Elytra's Model. Items are written in a list as `namespace:id` and seperated by commas.
 
@@ -55,4 +62,12 @@ On death, will the player retain the items in the Shorthand.
 
 # Trait Registry
 
-Mod WIP: for now you can register <a href="References">Trait References</a> using data packs but I have plans to implement a more global system with config later.
+The `Traits` page gives an easy way to quickly override existing Trait References or register new ones. Read more on <a href="References">Trait References</a> to familiarize yourself with this powerful system. After reading you'll have a file for a data pack. To package it into this config option take the `[namespace]` of the pack (`data/[namespace]/trait_ids/[trait_id]`) and the `[trait_id]` to create a new entry `"[namespace]:[trait_id]": {}`. The contents of your `[trait_id].json` will go between the `{}` and don't forget to separate each entry with commas.
+
+The final config should look like this...
+```json5
+{
+  "beansbackpacks:example1": {"bundle":{"size":1}},
+  "minecraft:example2": {"bulk":{"size":32}}
+}
+```
