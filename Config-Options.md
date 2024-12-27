@@ -1,4 +1,4 @@
-<h1 align="center">Server & Singleplayer &nbsp; &nbsp; &nbsp;</h1>
+<h1 align="center">Server & Singleplayer &nbsp; </h1>
 
 ## Shorthand & Tool Belt
 
@@ -40,7 +40,7 @@ On death, will the player retain the items in the Shorthand.
 
 *Default:* `false`
 
-<h1 align="center">Client &nbsp; &nbsp; &nbsp;</h1>
+<h1 align="center">Client &nbsp; </h1>
 
 ### `shorthand_hud_location` <br>
 Determines if the Shorthand HUD element will be near the hotbar like how the offhand is on the opposite side, or if the HUD element will be far from the hotbar in the corner of the screen. The Tool Bar HUD element will take the opposite choice.
@@ -60,7 +60,7 @@ If an item registered in this list is equipped in the Chestplate Slot, the Backp
 
 *Default:* `minecraft:elytra`
 
-<h1 align="center">Trait Registry &nbsp; &nbsp; &nbsp;</h1>
+<h1 align="center">Trait Registry &nbsp; </h1>
 
 The `Traits` page gives an easy way to quickly override existing Trait References or register new ones. Read more on <a href="References">Trait References</a> to familiarize yourself with this powerful system. 
 
@@ -74,7 +74,7 @@ The final config should look like this...
 }
 ```
 
-<h1 align="center">Features &nbsp; &nbsp; &nbsp;</h1>
+<h1 align="center">Features &nbsp; </h1>
 
 Features is a global data pack system that applies selected Features to every world once enabled. Any Data Packs in `...config/beansbackpacks/features` will appear here and clicking the pack will enable or disable them. 
 
