@@ -1,6 +1,6 @@
 <h1 align="center">Server & Singleplayer &nbsp; </h1>
 
-## Shorthand & Tool Belt
+## Tool Belt & Shorthand
 
 ### `tool_belt_size` <br>
 Determines the size of the Tool Belt
