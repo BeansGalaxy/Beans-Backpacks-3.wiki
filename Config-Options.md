@@ -62,7 +62,9 @@ On death, will the player retain the items in the Shorthand.
 
 # Trait Registry
 
-The `Traits` page gives an easy way to quickly override existing Trait References or register new ones. Read more on <a href="References">Trait References</a> to familiarize yourself with this powerful system. After reading you'll have a file for a data pack. To package it into this config option take the `[namespace]` of the pack (`data/[namespace]/trait_ids/[trait_id]`) and the `[trait_id]` to create a new entry `"[namespace]:[trait_id]": {}`. The contents of your `[trait_id].json` will go between the `{}` and don't forget to separate each entry with commas.
+The `Traits` page gives an easy way to quickly override existing Trait References or register new ones. Read more on <a href="References">Trait References</a> to familiarize yourself with this powerful system. 
+
+After reading you'll have a file for a data pack. To package it into this config option take the `[namespace]` of the pack (`data/[namespace]/trait_ids/[trait_id]`) and the `[trait_id]` to create a new entry `"[namespace]:[trait_id]": {}`. The contents of your `[trait_id].json` will go between the `{}` and don't forget to separate each entry with commas.
 
 The final config should look like this...
 ```json5
@@ -71,3 +73,17 @@ The final config should look like this...
   "minecraft:example2": {"bulk":{"size":32}}
 }
 ```
+
+# Features
+
+Features is a global data pack system that applies selected Features to every world once enabled. Any Data Packs in `...config/beansbackpacks/features` will appear here and clicking the pack will enable or disable them. 
+
+By Default you have 2 Packs that are built-into the mod...
+
+### Backpack Experiments
+
+Some features of the mod are important for showcasing the technical aspects of the mod but feel unfished in the default game. This is where they go to be shelfed for a later release or for legacy reasons.
+
+### Chest Like
+
+Changes all Backpacks to use a GUI similar to a standard chest.
