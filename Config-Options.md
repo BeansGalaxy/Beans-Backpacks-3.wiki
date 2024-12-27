@@ -1,23 +1,3 @@
-# Client
-
-### `shorthand_hud_location` <br>
-Determines if the Shorthand HUD element will be near the hotbar like how the offhand is on the opposite side, or if the HUD element will be far from the hotbar in the corner of the screen. The Tool Bar HUD element will take the opposite choice.
-
-**Choices:** `NEAR_CENTER`, `FAR_CORNER` <br>
-*Default:* `NEAR_CENTER`
-
-### `tool_belt_hud_visibility` <br>
-By default, when looking at a block the Tool Belt will display the suggested tool it finds to mine that block. Setting this to `SELECTED` will 
-hide the suggestions and only display the Tool Belt HUD when a Tool Belt tool is selected. When set to `HIDDEN` the Tool Belt will never show.
-
-**Choices:** `CONTEXT`, `SELECTED`, `HIDDEN` <br>
-*Default:* `CONTEXT`
-
-### `elytra_model_equipment` <br>
-If an item registered in this list is equipped in the Chestplate Slot, the Backpack also equipped will be positioned to display better with the Elytra's Model. Items are written in a list as `namespace:id` and seperated by commas.
-
-*Default:* `minecraft:elytra`
-
 # Server & Singleplayer
 
 ## Shorthand & Tool Belt
@@ -59,6 +39,26 @@ On death, will the player retain the items in the Tool Belt.
 On death, will the player retain the items in the Shorthand.
 
 *Default:* `false`
+
+# Client
+
+### `shorthand_hud_location` <br>
+Determines if the Shorthand HUD element will be near the hotbar like how the offhand is on the opposite side, or if the HUD element will be far from the hotbar in the corner of the screen. The Tool Bar HUD element will take the opposite choice.
+
+**Choices:** `NEAR_CENTER`, `FAR_CORNER` <br>
+*Default:* `NEAR_CENTER`
+
+### `tool_belt_hud_visibility` <br>
+By default, when looking at a block the Tool Belt will display the suggested tool it finds to mine that block. Setting this to `SELECTED` will 
+hide the suggestions and only display the Tool Belt HUD when a Tool Belt tool is selected. When set to `HIDDEN` the Tool Belt will never show.
+
+**Choices:** `CONTEXT`, `SELECTED`, `HIDDEN` <br>
+*Default:* `CONTEXT`
+
+### `elytra_model_equipment` <br>
+If an item registered in this list is equipped in the Chestplate Slot, the Backpack also equipped will be positioned to display better with the Elytra's Model. Items are written in a list as `namespace:id` and seperated by commas.
+
+*Default:* `minecraft:elytra`
 
 # Trait Registry
 
