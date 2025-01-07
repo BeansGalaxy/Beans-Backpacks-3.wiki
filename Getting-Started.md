@@ -16,9 +16,9 @@ This slots is where you equip and control the Backpacks. With a Backpack in this
 
 Holding CTRL while clicking the Backpack instantly pulls it into your inventory, alternatively, clicking a slot from the inventory will move it to your Backpack (similar to holding shift in a chest). You can also press Q to drop items and right-click to split stacks. The Backpack should feel like an extended slot and can be controlled just like you would expect.
 
-## Utility Slots
+## Utilities
 
-Equipping the Backpack will grant the player with Utility Slots. These slots give the player special utilities depending on what items are present. 
+Equipping the Backpack will grant the player with slots for Utilities. These slots give the player special utilities depending on what items are present. 
 
 | Item | Utility |
 |-------|--------|
