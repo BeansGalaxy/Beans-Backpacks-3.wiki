@@ -4,6 +4,7 @@
 <a href="Getting-Started#tool-belt"> Tool Belt </a> <br>
 <a href="Getting-Started#shorthand"> Shorthand </a> <br>
 <a href="Getting-Started#back-slot"> Back Slot </a> <br>
+<a href="Getting-Started#utilities"> Utilities </a> <br>
 </h3></details>
 <h3><details><summary><a href="Getting-Started#using-backpacks">Using Backpacks</a></summary>
 <a href="Getting-Started#the-inventory"> The Inventory </a> <br>
