@@ -54,6 +54,12 @@ NBT Stacking is an experimental feature which allows items which are able to sta
 
 <h1 align="center">Client &nbsp; </h1>
 
+### `back_slot_pos` & `back_and_utility_direction`
+Determines the location of the Back Slot and the corresponding Utilities in the player's inventory. `back_slot_pos` dictates where the Back Slot is located and `back_and_utility_direction` determines the direction the Utilities are relative to the Back Slot
+
+**Choices:** `UP`, `RIGHT`, `DOWN`, `LEFT` <br>
+*Default:* `UP`
+
 ### `shorthand_hud_location` <br>
 Determines if the Shorthand HUD element will be near the hotbar like how the offhand is on the opposite side, or if the HUD element will be far from the hotbar in the corner of the screen. The Tool Bar HUD element will take the opposite choice.
 
