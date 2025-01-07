@@ -8,13 +8,23 @@ In the bottom right corner of the screen you'll see the suggested tool to Tool B
 
 ## Shorthand
 
-The Shorthand serves to free up space on your hotbar for a weapon or special tool that goes everywhere you go. The Shorthand is activated by pressing <code>\`\~</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing <code>\`\~</code> again will unequip it and return the hotbar to the slot you had it last.
+The Shorthand is a extension of the Tool Belt for special tools that goes everywhere you go. The Shorthand is activated by pressing <code>\`\~</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing <code>\`\~</code> again will unequip it and return the hotbar to the slot you had it last. On top of that, if the Tool Belt cannot find a suitable tool then it will search the shorthand for something to mine the block you need.
 
 ## Back Slot
 
 This slots is where you equip and control the Backpacks. With a Backpack in this slot, the slot now becomes your entry and exit to it's inventory. Click while holding an item in your cursor and that item will be stored. With a few items in the Backpack you can scroll the mouse wheel to select any specific item you might need, then just click to take it out.
 
 Holding CTRL while clicking the Backpack instantly pulls it into your inventory, alternatively, clicking a slot from the inventory will move it to your Backpack (similar to holding shift in a chest). You can also press Q to drop items and right-click to split stacks. The Backpack should feel like an extended slot and can be controlled just like you would expect.
+
+## Utility Slots
+
+Equipping the Backpack will grant the player with Utility Slots. These slots give the player special utilities depending on what items are present. 
+
+| Item | Utility |
+|-------|--------|
+| Spyglass | Optifine-Like Zoom with `B` |
+| Totem | Pops on Death | 
+| Rocket | Space while flying gives boost |
 
 <h1>Using Backpacks</h1>
 
