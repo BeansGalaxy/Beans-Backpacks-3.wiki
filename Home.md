@@ -15,7 +15,8 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 <ddd>
 <a href="Getting-Started#tool-belt"> Tool Belt</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#shorthand"> Shorthand</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Getting-Started#back-slot"> Back Slot</a>
+<a href="Getting-Started#back-slot"> Back Slot</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Getting-Started#utility-slot"> Utility Slot</a>
 </ddd>
 <dd><h3><a href="Getting-Started#using-backpacks"> Using Backpacks </h3></dd>
 <ddd>
