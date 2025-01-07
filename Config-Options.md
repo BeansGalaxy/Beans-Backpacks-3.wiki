@@ -115,3 +115,7 @@ Some features of the mod are important for showcasing the technical aspects of t
 ### Chest Like
 
 Changes all Backpacks to use a GUI similar to a standard chest.
+
+### Copper Backpacks
+
+Adds Copper Based Backpacks to the game.
