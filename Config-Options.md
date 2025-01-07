@@ -23,6 +23,11 @@ By default, the toolbelt will **not** select a tool if it's on it's last durabil
 
 *Default:* `false`
 
+### `allow_shorthand_weapons` <br>
+Since 0.5-beta the shorthand is no longer able to equip weapons. Setting this option to `true` will allow any item with Main Hand Attribute Modifiers (+X Attack Damage) to be equipped, as well as Bows and Crossbows. 
+
+*Default:* `false`
+
 ## Keep Inventory
 
 ### `keep_back_on_death` <br>
@@ -40,6 +45,13 @@ On death, will the player retain the items in the Shorthand.
 
 *Default:* `false`
 
+## Miscallaneous
+
+### `do_nbt_stacking` <br>
+NBT Stacking is an experimental feature which allows items which are able to stack but typically wouldn't due to mismatched NBT to combine into a stack. 
+
+*Default:* `false`
+
 <h1 align="center">Client &nbsp; </h1>
 
 ### `shorthand_hud_location` <br>
@@ -54,6 +66,16 @@ hide the suggestions and only display the Tool Belt HUD when a Tool Belt tool is
 
 **Choices:** `CONTEXT`, `SELECTED`, `HIDDEN` <br>
 *Default:* `CONTEXT`
+
+### `disable_equipable_render` <br>
+Disables backpacks and `beansbackpacks:equipable` rendering on the player.
+
+*Default:* `false`
+
+### `disable_shorthand_render` <br>
+Disables shorthand items from rendering on the player's back.
+
+*Default:* `false`
 
 ### `elytra_model_equipment` <br>
 If an item registered in this list is equipped in the Chestplate Slot, the Backpack also equipped will be positioned to display better with the Elytra's Model. Items are written in a list as `namespace:id` and seperated by commas.
