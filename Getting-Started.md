@@ -18,13 +18,18 @@ Holding CTRL while clicking the Backpack instantly pulls it into your inventory,
 
 ## Utilities
 
-Equipping the Backpack will grant the player with slots for Utilities. These slots give the player special utilities depending on what items are present. 
+Equipping the Backpack will grant the player with slots for Utilities. Equipping specific items gives the player unique buffs and upgrades.
 
 | Item | Utility |
 |-------|--------|
 | Spyglass | Optifine-Like Zoom with `B` |
 | Totem | Pops on Death | 
 | Rocket | Space while flying gives boost |
+| Compass | HUD Element |
+| Clock | HUD Element |
+| Respawn Compass | HUD Element |
+| Conduit | Grants Conduit Power |
+| Ominous Banner | Consumed while within a Village or Trial Chamber, granting 5 minutes of Bad Omen I 
 
 <h1>Using Backpacks</h1>
 
@@ -32,17 +37,19 @@ Backpacks are meant to be an extension of the inventory without making vanilla s
 
 ## The Inventory
 
-In the early game, the inventory is quickly filled up by plants, crops, or mob drops. By putting a item in the Backpack it sets a sort of whitelist on the inventory. First it fills up any stacks you might be using in the inventory, then if the item is already present in the Backpack it'll store itself there. If your inventory is completely filled, the item will get put into your Backpack. 
+In the early game, the inventory is quickly filled up by plants, crops, or mob drops. By putting a item in the Backpack it sets a sort of whitelist on the inventory. First it fills up any stacks you might be using in the inventory to 64, then if the item is already present in the Backpack it'll store itself there. If your inventory is completely filled, the item will get put into your Backpack. 
 
 While looting dungeons or trial chambers you might come across loot that you wont need until you get home. Hold CTRL while clicking on an item to move it directly to the Backpack. 
 
 ## Placement
 
-While you fill up your backpack you wont be able to take it out of the Back Slot with items inside. Hold CTRL while Right-Clicking a block to set the backpack down into the world. From here you can Right Click to open a GUI and move things between your Hotbar and the Backpack or place the Backpack on top of a Hopper to do the work for you. Hold CTRL to pick the Backpack back up and equip it again.
+While you fill up your backpack you wont be able to take it out of the Back Slot with items inside. Hold CTRL while Right-Clicking a block to set the backpack down into the world. From here you can Right Click to open a GUI and move things between your entire Inventory and the Backpack or place the Backpack on top of a Hopper to do the work for you. Hold CTRL to pick the Backpack back up and equip it again.
 
-CTRL is the hotkey used for all the interactions with the Backpack but this can be changed in the Key Bind Options. By default it assumes the key bound to Sprint (CTRL). You can change this hotkey independently depending on if you're using the Backpack in menus or the world. You might also see "**Instant Place-Pickup**". This key will preform CTRL (*Place & Pickup*) + Right Click instantly. The default Place & Pickup feels more natural but transferring from more common backpack mod, the controls may be a little jarring. Bind this key to anything on the keyboard to have a more familiar feel to controlling these backpacks.
+CTRL is the hotkey used for all the interactions with the Backpack but this can be changed in the Key Bind Options. By default it assumes the key bound to Sprint (CTRL). You can change this hotkey independently depending on if you're using the Backpack in menus or the world. You might also see "**Instant Place-Pickup**". This key will preform CTRL (*Place & Pickup*) + Right Click instantly. The default Place & Pickup feels more natural, but transferring from more common backpack mod the controls may be a little jarring. Bind this key to anything on the keyboard to override the Place & Pickup key and have a more familiar feel to controlling these backpacks.
 
 ## Other's Equipment
+
+Players with Backpacks equipped can be right-clicked to open their backpacks. If this is someone you don't want digging around, facing the other player or simply moving will close the menu on them.
 
 Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with the Backpack you have on. While it's hanging from the Armor Stand you can right click the Backpack to open it's menu. The same goes for players too. Right Clicking on a Player's back while they have a Backpack equipped will open it and you can help them reach their items (or steal them if you're quick).
 
