@@ -2,7 +2,7 @@ Opening your inventory you'll see a few extra slots. At the bottom of the Invent
 
 ## The Shorthand
 
-Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in these slots. With those slots filled, attack a block. The slots will cycle through the tools you have and briefly equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Shorthand Slots, but this can be upgraded by entering the end, or by reaching level 30
+Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in these slots. With those slots filled, attack a block. The slots will cycle through the tools you have and briefly equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Shorthand Slots, but this can be upgraded by entering the end, or by reaching level 30.
 
 You can also manually equip tools from the shorthand by pressing <code>`~</code> by default. Using the scroll wheel will cycle through the equipped tools in the shorthand just like the Hotbar. To exit this mode; right click, attack, or press the keybind again.
 
