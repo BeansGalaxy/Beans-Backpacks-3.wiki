@@ -1,42 +1,28 @@
 <h1 align="center">Server & Singleplayer &nbsp; </h1>
 
-## Tool Belt & Shorthand
-
-### `tool_belt_size` <br>
-Determines the size of the Tool Belt
-
-*Default:* `2`
-
 ### `shorthand_size` <br>
 Determines the size of the Shorthand
 
-*Default:* `1`
-
-### `tool_belt_additions` <br>
-Accepts selected items to be stored in the Tool Belt. Items are written in a list as `namespace:id` and seperated by commas.
+*Default:* `2`
 
 ### `shorthand_additions` <br>
 Accepts selected items to be stored in the Shorthand. Items are written in a list as `namespace:id` and seperated by commas.
 
-### `tool_belt_break_items` <br>
-By default, the toolbelt will **not** select a tool if it's on it's last durability. Setting this to `true` will ignore the durability and break the tool anyways.
+### `shorthand_breaks_tool` <br>
+By default, the shorthand will **not** select a tool if it's on it's last durability. Setting this to `true` will ignore the durability and break the tool anyways.
 
 *Default:* `false`
 
-### `allow_shorthand_weapons` <br>
-Since 0.5-beta the shorthand is no longer able to equip weapons. Setting this option to `true` will allow any item with Main Hand Attribute Modifiers (+X Attack Damage) to be equipped, as well as Bows and Crossbows. 
+### `extend_shorthand_by_advancement`
+By default, the Shorthand gets extended once the player reaches Level 30 & once the player reaches the End. These goals can be changed since the system to expand these slots are dependent on Vanilla Achievements. Adding the namespaced id of the achievement to the list will expand the   slots by one for each achievement gained.
 
-*Default:* `false`
+*Default:* `[story/enter_the_end, beansbackpacks:shorthand/level_30]`
+
 
 ## Keep Inventory
 
 ### `keep_back_on_death` <br>
 On death, will the player retain the items in the Back Slot.
-
-*Default:* `false`
-
-### `keep_tool_belt_on_death` <br>
-On death, will the player retain the items in the Tool Belt.
 
 *Default:* `false`
 
@@ -54,6 +40,18 @@ NBT Stacking is an experimental feature which allows items which are able to sta
 
 <h1 align="center">Client &nbsp; </h1>
 
+### `shorthand_control`
+The shorthand has 2 ways to equip a tool. Manually through a key press, and Automatically through attacking a block with the correct tool. This config option lets you control how the Key Press equips the Shorthand and if Auto Equip is enabled.
+
+| Control | Auto Equip | Key Press |
+|-|-|-|
+| **Fixed** | Disabled | Press |
+| **Hard**  | Enabled  | Press |
+| **Mixed** | Enabled  | Hold  |
+| **Soft**  | Disabled | Hold  |
+
+*Default:* `Hard`
+
 ### `back_slot_pos` & `back_and_utility_direction`
 Determines the location of the Back Slot and the corresponding Utilities in the player's inventory. `back_slot_pos` dictates where the Back Slot is located and `back_and_utility_direction` determines the direction the Utilities are relative to the Back Slot
 
@@ -66,20 +64,8 @@ Determines if the Shorthand HUD element will be near the hotbar like how the off
 **Choices:** `NEAR_CENTER`, `FAR_CORNER` <br>
 *Default:* `NEAR_CENTER`
 
-### `tool_belt_hud_visibility` <br>
-By default, when looking at a block the Tool Belt will display the suggested tool it finds to mine that block. Setting this to `SELECTED` will 
-hide the suggestions and only display the Tool Belt HUD when a Tool Belt tool is selected. When set to `HIDDEN` the Tool Belt will never show.
-
-**Choices:** `CONTEXT`, `SELECTED`, `HIDDEN` <br>
-*Default:* `CONTEXT`
-
 ### `disable_equipable_render` <br>
 Disables backpacks and `beansbackpacks:equipable` rendering on the player.
-
-*Default:* `false`
-
-### `disable_shorthand_render` <br>
-Disables shorthand items from rendering on the player's back.
 
 *Default:* `false`
 
