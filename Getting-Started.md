@@ -1,18 +1,14 @@
 Opening your inventory you'll see a few extra slots. At the bottom of the Inventory you'll see 3 new slots. The 2 on the left are the Tool Slots, and the one on the right is the Shorthand. Above the Shield Slot is our last new slot, the Back Slot. Lets go over what each of these slots can do.
 
-## Tool Belt
+## The Shorthand
 
-Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in this slot. With those slots filled, attack a block. The slots will cycle through the tools you have and equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Tool Slots, but this can be upgraded.
+Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in these slots. With those slots filled, attack a block. The slots will cycle through the tools you have and briefly equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Shorthand Slots, but this can be upgraded by entering the end, or by reaching level 30
 
-In the bottom right corner of the screen you'll see the suggested tool to Tool Belt plans to use. The Tool Belt will not suggest a tool with 1 remaining durability, since these tools are not as heavily monitored if they were in the hotbar. This can be changed in the Config though with the setting `tool_belt_break_items`. The Tool Belt does not check for Silk Touch or Fortune so tools like that are better off in the Shorthand. 
-
-## Shorthand
-
-The Shorthand is a extension of the Tool Belt for special tools that goes everywhere you go. The Shorthand is activated by pressing <code>\`\~</code>. This will equip the item in that slot just as if you scrolled to it on your hotbar. Pressing <code>\`\~</code> again will unequip it and return the hotbar to the slot you had it last. On top of that, if the Tool Belt cannot find a suitable tool then it will search the shorthand for something to mine the block you need.
+You can also manually equip tools from the shorthand by pressing <code>`~</code> by default. Using the scroll wheel will cycle through the equipped tools in the shorthand just like the Hotbar. To exit this mode; right click, attack, or press the keybind again.
 
 ## Back Slot
 
-This slots is where you equip and control the Backpacks. With a Backpack in this slot, the slot now becomes your entry and exit to it's inventory. Click while holding an item in your cursor and that item will be stored. With a few items in the Backpack you can scroll the mouse wheel to select any specific item you might need, then just click to take it out.
+This slot is where you equip and control the Backpacks. With a Backpack in this slot, the slot now becomes your entry and exit to it's inventory. Click while holding an item in your cursor and that item will be stored. With a few items in the Backpack you can scroll the mouse wheel to select any specific item you might need, then just click to take it out.
 
 Holding CTRL while clicking the Backpack instantly pulls it into your inventory, alternatively, clicking a slot from the inventory will move it to your Backpack (similar to holding shift in a chest). You can also press Q to drop items and right-click to split stacks. The Backpack should feel like an extended slot and can be controlled just like you would expect.
 
