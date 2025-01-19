@@ -27,6 +27,8 @@ Equipping the Backpack will grant the player with slots for Utilities. Equipping
 | Conduit | Grants Conduit Power |
 | Ominous Banner | Consumed while within a Village or Trial Chamber, granting 5 minutes of Bad Omen I 
 
+<br>
+
 <h1>Using Backpacks</h1>
 
 Backpacks are meant to be an extension of the inventory without making vanilla systems like Chest Boats or Shulkers obsolete. Many of the world-to-inventory interactions tie in together with the backpack to hopefully help keep loot (or clutter) separate from the important items.
@@ -51,6 +53,8 @@ Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with t
 
 You can also equip them to Allay! When the Allay has a backpack equipped, it will follow that player who equipped it with the backpack. The Allay will try to stay within interaction range of the player and if the player is too far it will teleport to catch up. CTRL + Right Click the Allay to equip the backpack you're wearing to it and Right Click again to open the Backpack's Menu.
 
+<br>
+
 <h1>Bundle-Like Storage</h1>
 
 This mod introduces many new bundle-like items that all build off of the improved bundle mechanics. We'll start with the overhauled bundle first and work our way to the more unique items.
@@ -74,6 +78,8 @@ While potions are the focus of this item, you can instantly consume Honey Bottle
 ## Quiver
 
 The Quiver handles much differently than most bundle items. Firstly it only stores arrows (As expected). Using a Bow/Crossbow with the quiver equipped in either the Offhand or Back Slot pulls arrows from the quiver. Although the Quiver is equipment, the controls are similar to the Bundles and not the Backpacks. It can also be un-equipped from the inventory at any time whether it's storing arrows or not.
+
+<br>
 
 <h1>Other Storage Types</h1>
 
