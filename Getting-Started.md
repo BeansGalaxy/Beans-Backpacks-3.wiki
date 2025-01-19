@@ -1,4 +1,4 @@
-Opening your inventory you'll see a few extra slots. At the bottom of the Inventory you'll see 3 new slots. The 2 on the left are the Tool Slots, and the one on the right is the Shorthand. Above the Shield Slot is our last new slot, the Back Slot. Lets go over what each of these slots can do.
+Opening your inventory you'll see a few extra slots. At the bottom of the Inventory you'll see 3 new slots, The Shorthand. Above the Shield Slot is the Back Slot. With a backpack equipped our last slots appear, your Utilities. Lets go over what each of these slots can do.
 
 ## The Shorthand
 
