@@ -12,7 +12,7 @@ Traits are the term used for the Data Components that must be applied to a item 
 ### `beansbackpacks:bundle` 
 **Fields:** `size`, `sound`
 
-The bundle traits holds all kinds of items. The `size` field determines how many weighted stacks can be stored. One weighted stack can equal either 64 Cobblestone, 16 Ender Pearls, 32 Seeds and 8 Eggs, or 1 Iron Sword. 
+The bundle traits holds all kinds of items. The `size` field determines how many weighted stacks can be stored. One weighted stack can equal either 64 Cobblestone, 16 Ender Pearls, 32 Seeds + 8 Eggs, or 1 Iron Sword. 
 
 ### `beansbackpacks:lunch` 
 **Fields:** `size`, `sound`
