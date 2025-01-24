@@ -99,31 +99,6 @@ After filling out each field to display the models on both legs while equipped i
 When attached to an item, right clicking will place it down as an entity. If a trait is present then the entity will be converted into a backpack with functionality unique to that trait such as opening a menu when right clicked. The `model` field optionally takes a reference to a [.json item model](https://minecraft.wiki/w/Model#Item_models). Models are saved in a Resource Pack under the file path `assets/[namespace]/models/backpack/`. The `sound` field determines what the entity will sound like when damaged, destroyed, or placed
 
 
-### `beansbackpacks:equipable`
-**Fields:** `slots`, `model`, `trait_removable`, `sound_event`
-
-The equipable component allows for any item to be worn in the slot determined by the `slots` field. For example if I wanted the item to be equipable in the boots slot, the component would look like `[beansbackpacks:equipable={slots:"feet"}]` The option for slots are:
-
-| *name*          | "feet" |  "legs"  |  "chest"   | "head" |    "armor"     | "body" |    "torso"     |
-|-----------------|--------|----------|------------|--------|----------------|--------|----------------|
-| ***equipment*** | boots  | leggings | chestplate | helmet | any armor slot |  back  | chest and back |
-
-The next field `model` is more complex compared to placeable's model but similar. We need to attach the correct [.json item model](https://minecraft.wiki/w/Model#Item_models) to the correct limb. Continuing with the boots example above, we can attach models to each leg by writing: <br>
-`{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"}`
-
-| *name*     | "head" | "body" | "leftArm" | "RightArm" | "leftLeg" | "rightLeg" | "back" |
-|------------|--------|---------|-----------|------------|-----------|------------|--------|
-| ***limb*** |  Head  |  Torso  | Left Arm  | Right Arm  | Left Leg  | Right Leg  | **Note Below* |
-
-\*The selector "`back`" attaches the model to the same place as "`body`" but has some conditions. With a chestplate equipped, the model moves up and backwards by 1 pixel. While the player is crouching, the model moves downwards by one pixel.
-
-`trait_removable` is a simple `:true` or `:false` which determines if the item can be unequipped if it also has a trait currently storing anything. If set to true, the item will control like a bundle where right click inserts items. By default it is set to false and the item will need to be placed in the slot to be controlled with left or right click.
-
-Finally the field `sound_event` optionally asks for a reference to an in game sound to play once the item is equipped. The best way to test in-game sounds would be to run the `/playsound` command. If `sound_event` is excluded, there will be no sound when the item is equipped.
-
-After filling out each field to display the models on both legs while equipped in the boots slot and play an equip sound should look like this: <br>
-`[beansbackpacks:equipable={slots:"feet",model:{leftLeg:"namespace:backpack/left_model",rightLeg:"namespace:backpack/right_model"},sound_event:"example:sound"}]`
-
 # Item Model Predicates
 
 Both the Equipable and Placeable Components leverage Item Models to allow for customization. [Item Model Predicates](https://minecraft.wiki/w/Tutorials/Models#Item_predicates) is an advanced way to modify the item's model under specific conditions. The Minecraft Wiki has a full list of vanilla conditions you can check out [HERE](https://minecraft.wiki/w/Tutorials/Models#Item_predicates), and this mod adds a few we'll go over now.
