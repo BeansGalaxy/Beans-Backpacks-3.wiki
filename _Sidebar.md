@@ -30,5 +30,4 @@
 <a href="Config-Options#server--singleplayer"> &ensp; &ensp; Server & Singleplayer</a> <br>
 <a href="Config-Options#client"> &ensp; &ensp; Client</a> <br>
 <a href="Config-Options#trait-registry"> &ensp; &ensp; Trait Registry</a> <br>
-<a href="Config-Options#features"> &ensp; &ensp; Features</a> <br>
 </h3></details>
