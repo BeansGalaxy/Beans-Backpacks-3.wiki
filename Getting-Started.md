@@ -1,10 +1,4 @@
-Opening your inventory you'll see a few extra slots. At the bottom of the Inventory you'll see 3 new slots, The Shorthand. Above the Shield Slot is the Back Slot. With a backpack equipped our last slots appear, your Utilities. Lets go over what each of these slots can do.
-
-## The Shorthand
-
-Only tools like the pickaxe, shovel, axe, hoe, or shears can be placed in these slots. With those slots filled, attack a block. The slots will cycle through the tools you have and briefly equip the most efficient tool to break the block. If you are currently holding another tool the slots will not activate. By default you have 2 Shorthand Slots, but this can be upgraded by entering the end, or by reaching level 30.
-
-You can also manually equip tools from the shorthand by pressing <code>`~</code> by default. Using the scroll wheel will cycle through the equipped tools in the shorthand just like the Hotbar. To exit this mode; right click, attack, or press the keybind again.
+Opening your inventory you'll see a few extra slots. Above the Shield Slot is the Back Slot. With a backpack equipped there, our Utilities appear. Lets go over what each of these slots can do.
 
 ## Back Slot
 
@@ -78,31 +72,5 @@ While potions are the focus of this item, you can instantly consume Honey Bottle
 ## Quiver
 
 The Quiver handles much differently than most bundle items. Firstly it only stores arrows (As expected). Using a Bow/Crossbow with the quiver equipped in either the Offhand or Back Slot pulls arrows from the quiver. Although the Quiver is equipment, the controls are similar to the Bundles and not the Backpacks. It can also be un-equipped from the inventory at any time whether it's storing arrows or not.
-
-<br>
-
-<h1>Other Storage Types</h1>
-
-These are additional containers that function much differently than the previous Bundle-Backpack items. Most simmilarly is the bulk storage so we will start there.
-
-## Bulk
-
-The Bulk Storage uses similar controls to the bundle items, however, it can only store one kind of item. Item dragging, CTRL + Q, and other functionality is all the same.
-
-## Chest
-
-Wiki WIP
-
-## Fluids
-
-The Netherite Bucket holds multiple buckets in a single item. In the inventory, using a Netherite Bucket on a bottle or bucket will fill the Bucket or Clicking a bottle/bucket on the Netherite Bucket will do the same. Empty buckets/bottles will drain the Netherite Bucket.
-
-Right clicking the Netherite Bucket on a block or cauldron will work as expected like a normal bucket.
-
-## Experience
-
-Right Clicking with the Vial o' Enchanting removes experience from the player if empty, then returns that experience once clicked when filled. The amount of XP that is stores may be misleading since the more levels a player has, the slower it is to reach the next level. 
-
-By default the Vial o' Enchanting stores 21 Levels. Using an empty vial while a player has 30 Levels, the vial will be completely full and the player will be left with 27 Levels. If a player with no experience uses that full vial, they will be brought to 21 Levels as expected.
 
 <h3 align="right"><br>Tecnical Overview<br><a href="Data-Components">Data Components</a></h3>
