@@ -1,7 +1,6 @@
 <h3><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3>Basic Overview<h3>
 <h3><details><summary><a href="Getting-Started">Getting Started</a></summary>
-<a href="Getting-Started#the-shorthand"> &ensp; &ensp; The Shorthand </a> <br>
 <a href="Getting-Started#back-slot"> &ensp; &ensp; Back Slot </a> <br>
 <a href="Getting-Started#utilities"> &ensp; &ensp; Utilities </a> <br>
 </h3></details>
@@ -16,11 +15,6 @@
 <a href="Getting-Started#lunch-box"> &ensp; &ensp; Lunch Box </a> <br>
 <a href="Getting-Started#alchemy"> &ensp; &ensp; Alchemy </a> <br>
 <a href="Getting-Started#quiver"> &ensp; &ensp; Quiver </a>
-</h3></details>
-<h3><details><summary><a href="Getting-Started#other-storage-types">Other Storage Types</a></summary>
-<a href="Getting-Started#bulk"> &ensp; &ensp; Bulk </a> <br>
-<a href="Getting-Started#fluids"> &ensp; &ensp; Fluids </a> <br>
-<a href="Getting-Started#experience"> &ensp; &ensp; Experience </a> <br>
 </h3></details>
 <hr><h3>Tecnical Overview<h3>
 <h3><details><summary><a href="Data-Components">Data Components</a></summary>
