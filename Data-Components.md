@@ -34,26 +34,6 @@ Holds Arrows. With the Quiver trait equipped in the offhand, a Bow or Crossbow w
 
 Holds all kinds of items. CTRL + Clicking the Chest item will open a menu where you can move items to and from it's inventory and the screen you accessed the menu from. Releasing CTRL will hide the chest's menu until CTRL is pressed again.
 
-### `beansbackpacks:bulk` 
-**Fields:** `size`, `sound`
-
-Holds all kinds of items while the `size` field multiplies the item's stack size by that amount. Items can have different components but all item ids must match to be stored in this container.
-
-### `beansbackpacks:experience` 
-**Fields:** `size`, `sound`
-
-Holds experience points. `size` determines how many total levels can be held but when storing and retrieving XP, the amount will be taken as points and not levels. For example 7 Levels is 91 total points, but 26 Levels is 997 points. To get to level 27 you'd need 92 points or 7 Levels and a point.
-
-### `beansbackpacks:bucket` 
-**Fields:** `size`, `sound`
-
-Holds fluids. `size` determines how many Buckets it can hold. Collecting fluids with bottles or smaller increments than a whole bucket will drain a portion of a bucket.
-
-### `beansbackpacks:battery` 
-**Fields:** `size`, `speed`, `sound`
-
-\*\****WORK IN PROGRESS***** Holds energy and a single item. Placing an item inside of the battery will begin to transfer energy from the battery to the item. Although I think this is a great idea for Mod Packs, the charging mechanic needs to be implemented for each unique mod. Because of that, this trait unstable in it's current state. If a mod is not supported, the battery will discharge while the stored item does not take any charge.
-
 # Other Components
 
 ### `beansbackpacks:placeable`
@@ -97,6 +77,10 @@ After filling out each field to display the models on both legs while equipped i
 **Fields:** `model`, `sound`
 
 When attached to an item, right clicking will place it down as an entity. If a trait is present then the entity will be converted into a backpack with functionality unique to that trait such as opening a menu when right clicked. The `model` field optionally takes a reference to a [.json item model](https://minecraft.wiki/w/Model#Item_models). Models are saved in a Resource Pack under the file path `assets/[namespace]/models/backpack/`. The `sound` field determines what the entity will sound like when damaged, destroyed, or placed
+
+### `beansbackpacks:display`
+
+Simply takes a namespaced location for a item model and overrides it's current model. Try it for yourself; `/give @p minecraft:diamond[beansbackpacks:display="minecraft:iron_ingot"]`. This gives a diamond to the player while looking like a Iron Ingot. `display` takes the model `minecraft:iron_ingot` and disguises the diamond by directing it to render as the given model.
 
 
 # Item Model Predicates
