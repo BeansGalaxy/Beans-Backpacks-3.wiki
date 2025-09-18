@@ -13,7 +13,6 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 <h1> Basic Overview </h1>
 <dd><h3><a href="Getting-Started"> Getting Started </h3></dd>
 <ddd>
-<a href="Getting-Started#the-shorthand"> The Shorthand</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#back-slot"> Back Slot</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#utilities"> Utilities</a>
 </ddd>
@@ -30,13 +29,6 @@ This mod was made with customizability in mind. All aspects of the Bundles, Back
 <a href="Getting-Started#lunch-box"> Lunch Box</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#alchemy"> Alchemy</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#quiver"> Quiver</a> 
-</ddd>
-
-<dd><h3><a href="Getting-Started#other-storage-types"> Other Storage Types </a></h3></dd>
-<ddd>
-<a href="Getting-Started#bulk"> Bulk</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Getting-Started#fluids"> Fluids</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Getting-Started#experience"> Experience</a> 
 </ddd>
 
 <br>
