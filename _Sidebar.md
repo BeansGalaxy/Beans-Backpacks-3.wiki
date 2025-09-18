@@ -26,10 +26,6 @@
 <a href="References#creating-a-reference"> &ensp; &ensp; Creating a Reference</a> <br>
 <a href="References#ender-traits"> &ensp; &ensp; Ender Traits</a> <br>
 </h3></details>
-<h3><details><summary><a href="Shorthand-&-Tool-Belt">Shorthand & Tool Belt</a></summary>
-<a href="Shorthand-&-Tool-Belt#attributes"> &ensp; &ensp; Attributes</a> <br>
-<a href="Shorthand-&-Tool-Belt#registry"> &ensp; &ensp; Registry</a> <br>
-</h3></details>
 <h3><details><summary><a href="Config-Options">Config Options</a></summary>
 <a href="Config-Options#server--singleplayer"> &ensp; &ensp; Server & Singleplayer</a> <br>
 <a href="Config-Options#client"> &ensp; &ensp; Client</a> <br>
