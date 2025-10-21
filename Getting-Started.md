@@ -42,7 +42,13 @@ Holding CTRL + Right-Click on a block, begins to place the backpack and a indica
 
 Once the player dies, the backpack will be dropped at your feet. As long as you weren't swimming in lava, your items will be safe in your Backpack. Whether the Backpack drops on death is dependent on the KeepInventory gamerule by default, but in the config the `keep_backpack_on_death` can be changed to; `Always`: ignores KeepInventory and always keeps the backpack, `Never`: ignores KeepInventory and always drops the backpack, and `KeepInventory` which is the default and follows the gamerule.
 
-### Equipping Entities
+### Other's Equipment
+
+Players with Backpacks equipped can be right-clicked to open their backpacks. If this is someone you don't want digging around, facing the other player or simply moving will close the menu on them.
+
+Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with the Backpack you have on. While it's hanging from the Armor Stand you can right click the Backpack to open it's menu. The same goes for players too. Right Clicking on a Player's back while they have a Backpack equipped will open it and you can help them reach their items (or steal them if you're quick).
+
+You can also equip them to Allay! When the Allay has a backpack equipped, it will follow that player who equipped it with the backpack. The Allay will try to stay within interaction range of the player and if the player is too far it will teleport to catch up. CTRL + Right Click the Allay to equip the backpack you're wearing to it and Right Click again to open the Backpack's Menu.
 
 ### Redstone
 
