@@ -1,10 +1,40 @@
-Opening your inventory you'll see a few extra slots. Above the Shield Slot is the Back Slot. With a backpack equipped there, our Utilities appear. Lets go over what each of these slots can do.
+Beans' Backpacks overhauls Minecraft's inventory by building on the bundle's mechanics to increase their functionality and ease of use. Many of the bundle's controls have been completely reworked from the ground up. 
 
-## Back Slot
+The bundle is crafted with one leather, and one string. Hold CTRL and click the Bundle to open up it's inventory. From there, move items between it's menu and your inventory. To close the menu CTRL click the bundle again. If you need to move many items, hold the bundle in the cursor and hold left click. Now dragging over any items will store them into it's inventory, alternatively holding right-click will empty the Bundle.
 
-This slot is where you equip and control the Backpacks. With a Backpack in this slot, the slot now becomes your entry and exit to it's inventory. Click while holding an item in your cursor and that item will be stored. With a few items in the Backpack you can scroll the mouse wheel to select any specific item you might need, then just click to take it out.
+# New Items
 
-Holding CTRL while clicking the Backpack instantly pulls it into your inventory, alternatively, clicking a slot from the inventory will move it to your Backpack (similar to holding shift in a chest). You can also press Q to drop items and right-click to split stacks. The Backpack should feel like an extended slot and can be controlled just like you would expect.
+All of the items in this mod build off the bundle's current controls while each having unique uses.
+
+## Lunch Box
+
+This bundle is crafted with a leather and a iron ingot. You are able to store 2 stacks of any edible item. Holding this item in your hand and using right-click will eat the selected food. To select another food you have stored, hover over the lunch box in the inventory and use your mouse wheel.
+
+## Quiver
+
+The quiver holds 8 stacks of arrows. With this anywhere in the inventory, Bows and Crossbows will take arrows from it. Picking up new arrows from the ground will automatically store themself in the quiver. The selected arrow, and it's amount, is shown over the quiver. To change the selection, use your mouse wheel.
+
+## Alchemy Bag
+
+This bundle holds 4 potions and is crafted with a leather and a amethyst. Holding the Alchemy Bag in your hand and right clicking, instantly uses the selected potion. As well as potions, you are able to store milk and honey bottles in the bag which are also instantly consumed. *(MWheel to change selection)*
+
+## Burlap Sack
+
+This block (not a bundle) holds 16 stacks of items. This block is placed in the world and is used like a chest or barrel but does not have a fixed amount of slots. Instead this block fills up depending on the size of each item, just like the bundle. Basically a "Big Bundle Block".
+
+# Backpacks
+
+Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your backpacks go. After equipping the Backpack, CTRL-Click/Right-Click opens the inventory where you can insert items as usual. CTRL is your best friend for accessing the Backpack. Ctrl-Click items anywhere, in chests or your inventory, to instantly move them to your backpack. Ctrl-Clicking a item in your Backpack, instantly moves it back out (like a shift click). 
+
+Leather Backpacks can be dyed to any color, similar to Leather Armor, and the Metal Backpacks can be trimmed in a Smiting Table using a pattern, or a Netherite Upgrade on either Iron or Gold Backpacks to upgrade them.
+
+## Controls
+
+With a backpack equipped, using Pick-Block on a block will pull any matching items out of the backpack and into your hand. Also using middle mouse on an item in the inventory will pull any matching item to the cursor.
+
+## World Interaction
+
+# WORK IN PROGRESS
 
 ## Utilities
 
