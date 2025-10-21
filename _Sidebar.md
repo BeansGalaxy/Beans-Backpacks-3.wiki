@@ -1,7 +1,10 @@
 <h3><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3>Basic Overview<h3>
 <h3><details><summary><a href="Getting-Started">Getting Started</a></summary>
-<a href="Getting-Started#back-slot"> &ensp; &ensp; Back Slot </a> <br>
+<a href="Getting-Started#new-items"> &ensp; &ensp; New Items </a> <br>
+<a href="Getting-Started#backpacks"> &ensp; &ensp; Backpacks </a> <br>
+<a href="Getting-Started#placement--pickup"> &ensp; &ensp; Placement & Pickup </a> <br>
+<a href="Getting-Started#others-equipment"> &ensp; &ensp; Other's Equipment </a> <br>
 <a href="Getting-Started#utilities"> &ensp; &ensp; Utilities </a> <br>
 </h3></details>
 <h3><details><summary><a href="Getting-Started#using-backpacks">Using Backpacks</a></summary>
