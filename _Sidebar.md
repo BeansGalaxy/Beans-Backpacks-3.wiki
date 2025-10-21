@@ -1,24 +1,31 @@
 <h3><a href="https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki">Home</a></h3>
 <hr><h3>Basic Overview<h3>
-<h3><details><summary><a href="Getting-Started">Getting Started</a></summary>
-<a href="Getting-Started#new-items"> &ensp; &ensp; New Items </a> <br>
-<a href="Getting-Started#backpacks"> &ensp; &ensp; Backpacks </a> <br>
-<a href="Getting-Started#placement--pickup"> &ensp; &ensp; Placement & Pickup </a> <br>
-<a href="Getting-Started#others-equipment"> &ensp; &ensp; Other's Equipment </a> <br>
+
+<h3><details><summary><a href="Getting-Started#new-items">New Items</a></summary>
+<a href="Getting-Started#lunch-box"> &ensp; &ensp; Lunch Box </a> <br>
+<a href="Getting-Started#quiver"> &ensp; &ensp; Quiver </a> <br>
+<a href="Getting-Started#alchemy-bag"> &ensp; &ensp; Alchemy Bag </a> <br>
+<a href="Getting-Started#burlap-sack"> &ensp; &ensp; Burlap Sack </a> <br>
+</h3></details>
+
+<h3><details><summary><a href="Getting-Started#backpacks">Backpacks</a></summary>
+<a href="Getting-Started#backpacks"> &ensp; &ensp; How to Use </a> <br>
+<a href="Getting-Started#moving-items"> &ensp; &ensp; Moving Items </a> <br>
 <a href="Getting-Started#utilities"> &ensp; &ensp; Utilities </a> <br>
 </h3></details>
-<h3><details><summary><a href="Getting-Started#using-backpacks">Using Backpacks</a></summary>
-<a href="Getting-Started#the-inventory"> &ensp; &ensp; The Inventory </a> <br>
-<a href="Getting-Started#placement"> &ensp; &ensp; Placement </a> <br>
-<a href="Getting-Started#others-equipment"> &ensp; &ensp; Other's Equipment </a> <br>
+
+<h3><details><summary><a href="Getting-Started#placement--pickup">Placement & Pickup</a></summary>
+<a href="Getting-Started#placement--pickup"> &ensp; &ensp; Placing a Backpack </a> <br>
+<a href="Getting-Started#on-death"> &ensp; &ensp; On Death </a> <br>
+<a href="Getting-Started#redstone"> &ensp; &ensp; Redstone </a> <br>
 </h3></details>
-<h3><details><summary><a href="Getting-Started#bundle-like-storage">Bundle-Like Storage</a></summary>
-<a href="Getting-Started#bundles"> &ensp; &ensp; Bundles </a> <br>
-<a href="Getting-Started#backpacks"> &ensp; &ensp; Backpacks </a> <br>
-<a href="Getting-Started#lunch-box"> &ensp; &ensp; Lunch Box </a> <br>
-<a href="Getting-Started#alchemy"> &ensp; &ensp; Alchemy </a> <br>
-<a href="Getting-Started#quiver"> &ensp; &ensp; Quiver </a>
+
+<h3><details><summary><a href="Getting-Started#others-equipment">Other's Equipment</a></summary>
+<a href="Getting-Started#others-equipment"> &ensp; &ensp; Players </a> <br>
+<a href="Getting-Started#armor-stands"> &ensp; &ensp; Armor Stands </a> <br>
+<a href="Getting-Started#allay"> &ensp; &ensp; Allay </a> <br>
 </h3></details>
+
 <hr><h3>Tecnical Overview<h3>
 <h3><details><summary><a href="Data-Components">Data Components</a></summary>
 <a href="Data-Components#what-are-traits"> &ensp; &ensp; What are Traits?</a> <br>
