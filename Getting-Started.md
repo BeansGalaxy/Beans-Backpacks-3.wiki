@@ -34,6 +34,21 @@ Ctrl-Click items anywhere, in chests or your inventory, to instantly move them t
 
 When your inventory fills up, any items that try but cannot fit into the inventory will overflow into the Backpack. If you still have room but have a matching item in the backpack, the item to pickup will; first fill up any stacks in the inventory, then tries the backpack. 
 
+# Utilities
+
+Equipping the Backpack will grant the player with slots for Utilities. Equipping specific items gives the player unique buffs and upgrades.
+
+| Item | Utility |
+|-------|--------|
+| Spyglass | Optifine-Like Zoom with `B` |
+| Totem | Pops on Death | 
+| Rocket | Space while flying gives boost |
+| Compass | HUD Element |
+| Clock | HUD Element |
+| Respawn Compass | HUD Element |
+| Conduit | Grants Conduit Power |
+| Ominous Banner | Consumed while within a Village or Trial Chamber, granting 5 minutes of Bad Omen 
+
 # Placement & Pickup
 
 Holding CTRL + Right-Click on a block, begins to place the backpack and a indicator of the progress appears under the crosshair. By releasing Right-Click early, or looking away from the block, the placement is canceled and the player right-clicks the block as if CTRL was never pressed. By Default, Place/Pickup of the Backpack is bound to the key for Sprint (CTRL). If you would not like to wait, rebinding this key will remove the progress bar. If you would like to press one button and skip the Right-Click, under keybinds you can rebind Instant Place which on press places the backpack instantly at the block you are looking at.
@@ -56,19 +71,6 @@ Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with t
 ### Allay
 You can also equip them to Allay! When the Allay has a backpack equipped, it will follow that player who equipped it with the backpack. The Allay will try to stay within interaction range of the player and if the player is too far it will teleport to catch up. CTRL + Right Click the Allay to equip the backpack you're wearing to it and Right Click again to open the Backpack's Menu.
 
-# Utilities
-
-Equipping the Backpack will grant the player with slots for Utilities. Equipping specific items gives the player unique buffs and upgrades.
-
-| Item | Utility |
-|-------|--------|
-| Spyglass | Optifine-Like Zoom with `B` |
-| Totem | Pops on Death | 
-| Rocket | Space while flying gives boost |
-| Compass | HUD Element |
-| Clock | HUD Element |
-| Respawn Compass | HUD Element |
-| Conduit | Grants Conduit Power |
-| Ominous Banner | Consumed while within a Village or Trial Chamber, granting 5 minutes of Bad Omen I 
+<br>
 
 <h3 align="right"><br>Tecnical Overview<br><a href="Data-Components">Data Components</a></h3>
