@@ -6,35 +6,51 @@ The bundle is crafted with one leather, and one string. Hold CTRL and click the 
 
 All of the items in this mod build off the bundle's current controls while each having unique uses.
 
-## Lunch Box
+### Lunch Box
 
 This bundle is crafted with a leather and a iron ingot. You are able to store 2 stacks of any edible item. Holding this item in your hand and using right-click will eat the selected food. To select another food you have stored, hover over the lunch box in the inventory and use your mouse wheel.
 
-## Quiver
+### Quiver
 
 The quiver holds 8 stacks of arrows. With this anywhere in the inventory, Bows and Crossbows will take arrows from it. Picking up new arrows from the ground will automatically store themself in the quiver. The selected arrow, and it's amount, is shown over the quiver. To change the selection, use your mouse wheel.
 
-## Alchemy Bag
+### Alchemy Bag
 
 This bundle holds 4 potions and is crafted with a leather and a amethyst. Holding the Alchemy Bag in your hand and right clicking, instantly uses the selected potion. As well as potions, you are able to store milk and honey bottles in the bag which are also instantly consumed. *(MWheel to change selection)*
 
-## Burlap Sack
+### Burlap Sack
 
 This block (not a bundle) holds 16 stacks of items. This block is placed in the world and is used like a chest or barrel but does not have a fixed amount of slots. Instead this block fills up depending on the size of each item, just like the bundle. Basically a "Big Bundle Block".
 
 # Backpacks
 
-Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your backpacks go. After equipping the Backpack, CTRL-Click/Right-Click opens the inventory where you can insert items as usual. CTRL is your best friend for accessing the Backpack. Ctrl-Click items anywhere, in chests or your inventory, to instantly move them to your backpack. Ctrl-Clicking a item in your Backpack, instantly moves it back out (like a shift click). 
+Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your backpacks go. After equipping the Backpack, open it's inventory by either; Right-Click, Double-Click, or CTRL + Left-Click. CTRL is your best friend for accessing the Backpack. For future reference, the CTRL key can be rebound in Options->Keybinds->Beans' Backpacks->Menu Key. In the wiki I will continue to call it CTRL.
 
 Leather Backpacks can be dyed to any color, similar to Leather Armor, and the Metal Backpacks can be trimmed in a Smiting Table using a pattern, or a Netherite Upgrade on either Iron or Gold Backpacks to upgrade them.
 
-## Controls
+### Moving Items
 
-With a backpack equipped, using Pick-Block on a block will pull any matching items out of the backpack and into your hand. Also using middle mouse on an item in the inventory will pull any matching item to the cursor.
+Ctrl-Click items anywhere, in chests or your inventory, to instantly move them to your backpack. Ctrl-Clicking a item in your Backpack, instantly moves it back out (like a shift click). Similar to Creative Mode, use Middle-Mouse on a block to search the backpack for matching blocks, and equip them to your main-hand. Using Middle-Mouse on a item in the inventory, pulls any matching item from the backpack to the cursor.
 
-## World Interaction
+When your inventory fills up, any items that try but cannot fit into the inventory will overflow into the Backpack. If you still have room but have a matching item in the backpack, the item to pickup will; first fill up any stacks in the inventory, then tries the backpack. 
+
+# Backpack Placement & Pickup
+
+Holding CTRL + Right-Click on a block, begins to place the backpack and a indicator of the progress appears under the crosshair. By releasing Right-Click early, or looking away from the block, the placement is canceled and the player right-clicks the block as if CTRL was never pressed. By Default, Place/Pickup of the Backpack is bound to the key for Sprint (CTRL). If you would not like to wait, rebinding this key will remove the progress bar. If you would like to press one button and skip the Right-Click, under keybinds you can rebind Instant Place which on press places the backpack instantly at the block you are looking at.
+
+### On Death
+
+Once the player dies, the backpack will be dropped at your feet. As long as you weren't swimming in lava, your items will be safe in your Backpack. Whether the Backpack drops on death is dependent on the KeepInventory gamerule by default, but in the config the `keep_backpack_on_death` can be changed to; `Always`: ignores KeepInventory and always keeps the backpack, `Never`: ignores KeepInventory and always drops the backpack, and `KeepInventory` which is the default and follows the gamerule.
+
+### Equipping Entities
+
+### Redstone
+
+<br><br><br><br>
 
 # WORK IN PROGRESS
+
+<br><br><br><br>
 
 ## Utilities
 
