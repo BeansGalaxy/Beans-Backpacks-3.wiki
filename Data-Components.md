@@ -35,7 +35,7 @@ Stores items similar to the `chest` trait and holds Potions, Water Bottles, Hone
 Stores items similar to the `chest` trait and holds Arrows. With the Quiver trait anywhere in the inventory, a Bow or Crossbow will search for it and use any arrows stored inside. Using the mouse wheel you can change the selected arrow that the Bows would use. Picking up an arrow from the ground will immediately store it in the quiver.
 
 ### `beansbackpacks:backpack`
-**Fields:`` `size`, `sound`, `slot`, `texture`
+**Fields:** `size`, `sound`, `slot`, `texture`
 
 Similar to the bundle trait but is equipped to the player's back. The additional fields `slot`, handles which slot the backpack is equipped whether it's the back, like a backpack, or the legs, like leather leggings. `texture` is responsible for the texture when the backpack is placed.
 
