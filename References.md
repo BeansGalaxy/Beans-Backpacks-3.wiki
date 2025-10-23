@@ -120,9 +120,15 @@ The [Filter Component](https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki/Dat
 ```
 </td></tr></tbody></table>
 
-## Custom Display
+### Custom Display
 
+The `display` field redirects a Item's Model. For instance, the Item Model for an Iron Ingot is `minecraft:iron_ingot`. To redirect our Reference to display as an Iron Ingot, use the example below. With a Resource Pack you are able to create custom Item Models and can re-texture items depending on which reference is present. Place any extra models you'd like to load into `assets/beansbackpacks/models/backpacks/` folder. Any other folder, and the Model will not be found.
 
+```json
+
+  "display": "minecraft:iron_ingot"
+
+```
 
 ### Attribute Modifiers
 
