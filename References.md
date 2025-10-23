@@ -1,42 +1,31 @@
-References are where all of the data driven aspects of this mod come together. The `beansbackpacks:reference` Component holds a reference to a .json file which declares a; Trait Component, Equipable Component, Placeable Comonent, and Attribute Modifiers Component. 
+References are where all of the data driven aspects of this mod come together. The `beansbackpacks:reference` Component holds a reference to a .json file which declares a Trait Component and optionally a; Display Component, Filter Component, and Attribute Modifier Component. 
 
-This section brings all of the prior technical aspects of the mod into one. Play around with the commands and understand how to write Traits, Equipable, and Placeable Components first before beginning this section. Its a doosy...
+This section brings all of the prior technical aspects of the mod into one. Play around with the commands and understand how to write Traits, Display, and Filter Components first before beginning this section. Its a doosy...
 
 # Creating A Reference
 
 The Reference Component is simply written as `[beansbackpacks:reference="namespace:example"]` 
 
-`namespace:example` would reference a .json file at `data/namespace/trait_ids/example.json` where all the information about the reference is stored. Inside of that file we need to now describe the Trait, Equipable, Placeable, and Attribute Components.
+`namespace:example` would reference a .json file at `data/namespace/trait_ids/example.json` where all the information about the reference is stored. Inside of that file we need to now describe the Trait, Display, Filter, and Attribute Components.
 
 ### Traits
 
-Traits are written similar to how they are seen in the /give command with a few key differences. Since we are specifically looking for a trait, there's no need for the `beansbackpacks:` prefix. Also instead of an `=` to begin the fields, we'll use `:`. Here are examples of the bundle, chest, and bucket traits.
+Traits are written similar to how they are seen in the /give command with a few key differences. Since we are specifically looking for a trait, there's no need for the `beansbackpacks:` prefix. Also instead of an `=` to begin the fields, we'll use `:`. Here are examples of the bundle, lunch box, and backpack traits.
 
 <table>
 <thead><tr>
-<th class="tg-0lax">Chest</th>
 <th class="tg-0lax">Bundle</th>
-<th class="tg-0lax">Bucket</th>
+<th class="tg-0lax">Lunch Box</th>
+<th class="tg-0lax">Backpack</th>
 </tr>
 </thead>
 <tbody><tr><td>
 
 ```json
 
-  "chest": {
-    "rows": 3,
-    "columns": 9
-  }
-
-```
-
-</td><td>
-
-```json
-
   "bundle": {
     "size": 3,
-    "sound": "crunch"
+    "sound": "soft"
   }
 
 ```
@@ -45,34 +34,95 @@ Traits are written similar to how they are seen in the /give command with a few 
 
 ```json
 
-  "bucket": {
-    "size": 3
+  "lunch": {
+    "size": 1,
+    "sound": "clay"
   }
+
+```
+
+</td><td>
+
+```json
+
+  "parent": "beansbackpacks:iron_backpack",
+  "backpack": {
+    "texture": "beansbackpacks:copper"
+  }
+
 ```
 </td></tr></tbody></table>
 
+### Parented Traits
 
-### Equipable
+As you noticed in the Backpack example above, we have the field `parent`. With that field, the current `.json` file will overlay the existing fields on top of the `parent`. The Iron and Gold Backpacks, for example, function identically in game. Below are the References for each Backpack where you see the Gold Backpack is a copy of the Iron one with the exception of the `texture` field.
 
-What better place to wear this chest than our chest? Next we'll add an Equipable Component to the reference. 
-
-```json
-
-  "equipable": {
-    "slots": "chest"
-  }
-
-```
-
-### Placeable
+<table>
+<thead><tr>
+<th class="tg-0lax">data/beansbackpacks/trait_ids/iron_backpack.json</th>
+<th class="tg-0lax">data/beansbackpacks/trait_ids/gold_backpack.json</th>
+</tr>
+</thead>
+<tbody><tr><td>
 
 ```json
 
-  "placeable": {
-    "model": "namespace:item_model"
+  "backpack": {
+    "size": 9,
+    "texture": "beansbackpacks:iron",
+    "sound": "hard"
+  },
+  "utilities": 1
+
+```
+
+</td><td>
+
+```json
+
+  "parent": "beansbackpacks:iron_backpack",
+  "backpack": {
+    "texture": "beansbackpacks:gold"
   }
 
 ```
+</td></tr></tbody></table>
+
+### Item Whitelists
+
+The [Filter Component](https://github.com/BeansGalaxy/Beans-Backpacks-3/wiki/Data-Components#beansbackpacksfilter) can be used in the references to whitelist a list of Items or an entire [Item Tag](https://minecraft.wiki/w/Item_tag_(Java_Edition)). For a few Items simply listing them may be quicker, but for larger groups, and to stay organized, you may want to create your own custom Item Tag within data-packs. Below are examples of creating a list of Items and using a Item Tag.
+
+<table>
+<thead><tr>
+<th class="tg-0lax">List of Items</th>
+<th class="tg-0lax">Item Tag</th>
+</tr>
+</thead>
+<tbody><tr><td>
+
+```json
+
+  "filter": [
+    "minecraft:activator_rail",
+    "minecraft:detector_rail",
+    "minecraft:powered_rail",
+    "minecraft:rail"
+  ]
+
+```
+
+</td><td>
+
+```json
+
+  "filter": "#minecraft:rails"
+
+```
+</td></tr></tbody></table>
+
+## Custom Display
+
+
 
 ### Attribute Modifiers
 
