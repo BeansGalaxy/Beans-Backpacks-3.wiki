@@ -202,4 +202,4 @@ Lets walk though an example to make this more clear. The Lunch Box item holds 2 
 The Empty Ender Pouch item we've just created can now see the Traits of the reference. In order to point it to any data like Item Stacks or Fluid Amounts we'll also need a player to specify where that data is. Right-Clicking the item while holding it will create an entry for your player and allow you to start using the Ender Pouch just like the Lunch Box. Unlike the other Components in this mod, `beansbackpacks:empty_ender` only works while on the Empty Ender Pouch Item. 
 
 
-<h3 align="right">Technical Overview<br><a href="Shorthand-&-Tool-Belt">Shorthand & Tool Belt</a></h3>
+<h3 align="right">Technical Overview<br><a href="Config-Options">Config Options</a></h3>
