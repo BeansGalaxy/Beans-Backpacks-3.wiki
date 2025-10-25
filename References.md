@@ -188,7 +188,7 @@ To finish our reference, we'll save it to `data/namespace/trait_ids/example.json
 
 ```
 
-Running the command `/give @p iron_ingot[beansbackapcks:reference="namespace:example"]` will give us an Iron Ingot that looks like a Bucket. Once equipped in the Chestplate Slot, it grants us moon-like gravity and acts just like a iron backpack... cool! Take a look at [the built-in trait_ids](https://github.com/BeansGalaxy/Beans-Backpacks-3/tree/master/common/src/main/resources/data/beansbackpacks/trait_ids) that are responsible for all the items added by the mod.
+Running the command `/give @p iron_ingot[beansbackapcks:reference="namespace:example"]` will give us an Iron Ingot that looks like a Bucket. Once equipped in the Chestplate Slot, it grants us moon-like gravity and acts just like a iron backpack except only types of fish can be stored... cool! Take a look at [the built-in trait_ids](https://github.com/BeansGalaxy/Beans-Backpacks-3/tree/master/common/src/main/resources/data/beansbackpacks/trait_ids) that are responsible for all the items added by the mod.
 
 If by chance you'd like to modify existing values, just create a .json file with a matching name and file path in your data-pack to override it.
 
