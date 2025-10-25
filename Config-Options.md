@@ -1,16 +1,14 @@
-## Keep Inventory
+<h1 align="center">Common &nbsp; </h1>
 
 ### `keep_back_on_death` <br>
 On death, will the player retain the items in the Back Slot.
 
-*Default:* `false`
+**Choices:** <br>&nbsp; 
+`KeepInventory`: Drops or keeps the Back Slot depending on the KeepInventory Gamerule <br>&nbsp; 
+`Always`: Always keeps the Back Slot on death <br>&nbsp; 
+`Never`: Always drops the Back Slot on death
 
-## Miscallaneous
-
-### `do_nbt_stacking` <br>
-NBT Stacking is an experimental feature which allows items which are able to stack but typically wouldn't due to mismatched NBT to combine into a stack. 
-
-*Default:* `false`
+*Default:* `KeepInventory`
 
 <h1 align="center">Client &nbsp; </h1>
 
