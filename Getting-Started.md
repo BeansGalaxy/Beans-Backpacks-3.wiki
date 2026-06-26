@@ -22,6 +22,10 @@ This bundle holds 4 potions and is crafted with a leather and a amethyst. Holdin
 
 This block (not a bundle) holds 16 stacks of items. This block is placed in the world and is used like a chest or barrel but does not have a fixed amount of slots. Instead this block fills up depending on the amount of each item, not the amount of items, just like the bundle. Basically a "Big Bundle Block".
 
+### Decorated Pot
+
+Although this block is not new, the functionality has been changed. When placed the block can hold up to 2 double chests (108 stacks!) of the same item instead of typically a single stack. Right-Click with a item in your hand to insert it, Left click to remove an item. Items inserted must have matching ids but do not need matching components. As example, enchanted books with different enchantments can be stored together in this block or maybe tools with differing damage values as long as it is the same tool.
+
 # Backpacks
 
 Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your backpacks go. After equipping the Backpack, open it's inventory by either; Right-Click, Double-Click, or CTRL + Left-Click. CTRL is your best friend for accessing the Backpack. For future reference, the CTRL key can be rebound in Options->Keybinds->Beans' Backpacks->Menu Key. In the wiki I will continue to call it CTRL.
