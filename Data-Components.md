@@ -49,7 +49,7 @@ Simply takes a namespaced location for a item model and overrides it's current m
 
 With a trait present, this component takes either a list of namespaced item ids or a item tag which limits which items can be inserted into the present trait's inventory. As example, if you wanted to only allow for iron items to be stored in a bundle, the give command would look like; <br> `/give @p beansbackpacks:bundle[beansbackpacks:filter=["minecraft:iron_ingot","minecraft:iron_nugget","minecraft:iron_block"]]`. This item only allows Iron Ingots, Nuggets, and Block in the bundle. 
 
-Alternatively you could use minecraft [Item Tags](https://minecraft.wiki/w/Item_tag_(Java_Edition)) to filter items; `/give @p beansbackpacks:bundle[beansbackpacks:filter="#minecraft:trim_materials"]` gives the player a bundle that can only store materials which can be used to trim armor. 
+Alternatively you could use minecraft [Item Tags](https://minecraft.wiki/w/Item_tag_(Java_Edition)) to filter items; `/give @p beansbackpacks:bundle[beansbackpacks:filter="#minecraft:trim_materials"]` gives the player a bundle that can only store materials which can be used to trim armor. Inverting a tag by starting it with `!#` works as well.
 
 
 # Item Model Predicates
