@@ -1,6 +1,6 @@
-Beans' Backpacks overhauls Minecraft's inventory by building on the bundle's mechanics to increase their functionality and ease of use. Many of the bundle's controls have been completely reworked from the ground up. 
+Beans' Backpacks overhauls Minecraft's Inventory by building on the bundle's mechanics to increase their functionality and ease of use. Many of the bundle's controls have been completely reworked from the ground up. 
 
-The bundle is crafted with one leather, and one string. Hold CTRL and click the Bundle to open up it's inventory. From there, move items between it's menu and your inventory. To close the menu CTRL click the bundle again. If you need to move many items, hold the bundle in the cursor and hold left click. Now dragging over any items will store them into it's inventory, alternatively holding right-click will empty the Bundle.
+The bundle is crafted with one leather, and one string. Hold CTRL and click the Bundle to open up it's Inventory. From there, move items between it's menu and your Inventory. To close the menu CTRL click the bundle again. If you need to move many items, hold the bundle in the cursor and hold left click. Now dragging over any items will store them into it's Inventory, alternatively holding right-click will empty the Bundle.
 
 # New Items
 
@@ -12,7 +12,7 @@ This bundle is crafted with a leather and a iron ingot. You are able to store 2 
 
 ### Quiver
 
-The quiver holds 8 stacks of arrows. With this anywhere in the inventory, Bows and Crossbows will take arrows from it. Picking up new arrows from the ground will automatically store themself in the quiver. The selected arrow, and it's amount, is shown over the quiver. To change which arrow the bow selects, use your mouse wheel.
+The quiver holds 8 stacks of arrows. With this anywhere in the Inventory, Bows and Crossbows will take arrows from it. Picking up new arrows from the ground will automatically store themself in the quiver. The selected arrow, and it's amount, is shown over the quiver. To change which arrow the bow selects, use your mouse wheel.
 
 ### Alchemy Bag
 
@@ -28,15 +28,22 @@ Although this block is not new, the functionality has been changed. When placed 
 
 # Backpacks
 
-Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your backpacks go. After equipping the Backpack, open it's inventory by either; Right-Click, Double-Click, or CTRL + Left-Click. CTRL is your best friend for accessing the Backpack. For future reference, the CTRL key can be rebound in Options->Keybinds->Beans' Backpacks->Menu Key. In the wiki I will continue to call it CTRL.
+Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your Backpacks go. After equipping the Backpack, open it's Inventory by either; Right-Click, Double-Click, or CTRL + Left-Click. CTRL is your best friend for accessing the Backpack. For future reference, the CTRL key can be rebound in Options->Keybinds->Beans' Backpacks->Menu Key. In the wiki I will continue to call it CTRL.
 
 Leather Backpacks can be dyed to any color, similar to Leather Armor, and the Metal Backpacks can be trimmed in a Smiting Table using a pattern, or a Netherite Upgrade on either Iron or Gold Backpacks to upgrade them.
 
 ### Moving Items
 
-Ctrl-Click items anywhere, in chests or your inventory, to instantly move them to your backpack. Ctrl-Clicking a item in your Backpack, instantly moves it back out (like a shift click). Similar to Creative Mode, use Middle-Mouse on a block to search the backpack for matching blocks, and equip them to your main-hand. Using Middle-Mouse on a item in the inventory, pulls any matching item from the backpack to the cursor.
+Ctrl-Click items anywhere, in chests or your Inventory, to instantly move them to the Backpack. Ctrl-Clicking a item in your Backpack, instantly moves it back out (like a shift click). Similar to Creative Mode, use Middle-Mouse on a block to search the Backpack for matching blocks, and equip them to your main-hand. Using Middle-Mouse on a item in the Inventory, pulls any matching item from the Backpack to the cursor.
 
-When your inventory fills up, any items that try but cannot fit into the inventory will overflow into the Backpack. If you still have room but have a matching item in the backpack, the item to pickup will; first fill up any stacks in the inventory, then tries the backpack. 
+### Item Pickup
+The logic behind items being added to your Inventory has been changed while using the Backpack. With one equipped, it takes _ steps to store an item with you;
+
+1. Checks for any matching items in the Inventory and fills any incomplete stacks
+2. Checks the Backpack for matching items. If any, it stores the new item there
+3. Checks any Bundle-Like items in the Inventory for matching items. If any, stores the new item there
+4. If all the checks fail, it stores the item in the Inventory
+5. If the Inventory is full, it stores items in the Backpack
 
 # Utilities
 
@@ -55,25 +62,25 @@ Equipping the Backpack will grant the player with slots for Utilities. Equipping
 
 # Placement & Pickup
 
-Holding CTRL + Right-Click on a block, begins to place the backpack and a indicator of the progress appears under the crosshair. By releasing Right-Click early, or looking away from the block, the placement is canceled and the player right-clicks the block as if CTRL was never pressed. By Default, Place/Pickup of the Backpack is bound to the key for Sprint (CTRL). If you would not like to wait, rebinding this key will remove the progress bar. If you would like to press one button and skip the Right-Click, under keybinds you can rebind Instant Place which on press places the backpack instantly at the block you are looking at.
+Holding CTRL + Right-Click on a block, begins to place the Backpack and a indicator of the progress appears under the crosshair. By releasing Right-Click early, or looking away from the block, the placement is canceled and the player right-clicks the block as if CTRL was never pressed. By Default, Place/Pickup of the Backpack is bound to the key for Sprint (CTRL). If you would not like to wait, rebinding this key will remove the progress bar. If you would like to press one button and skip the Right-Click, under keybinds you can rebind Instant Place which on press places the Backpack instantly at the block you are looking at.
 
 ### On Death
 
-Once the player dies, the backpack will be dropped at your feet. As long as you weren't swimming in lava, your items will be safe in your Backpack. Whether the Backpack drops on death is dependent on the KeepInventory gamerule by default, but in the config the `keep_backpack_on_death` can be changed to; `Always`: ignores KeepInventory and always keeps the backpack, `Never`: ignores KeepInventory and always drops the backpack, and `KeepInventory` which is the default and follows the gamerule.
+Once the player dies, the Backpack will be dropped at your feet. As long as you weren't swimming in lava, your items will be safe in your Backpack. Whether the Backpack drops on death is dependent on the KeepInventory gamerule by default, but in the config the `keep_backpack_on_death` can be changed to; `Always`: ignores KeepInventory and always keeps the Backpack, `Never`: ignores KeepInventory and always drops the Backpack, and `KeepInventory` which is the default and follows the gamerule.
 
 ### Redstone
 
-Placed backpacks are able to be read by comparators while the backpack is hung on the block the comparator is reading from. Hoppers are also able to move item to and from backpacks by setting them on top or below the Hopper. A quirk of the Backpack is that flowing water does not push the backpack. They do float in water but horizontal movement is zeroed so where you place it is where it stays unless it is pushed by a piston.
+Placed Backpacks are able to be read by comparators while the Backpack is hung on the block the comparator is reading from. Hoppers are also able to move item to and from Backpacks by setting them on top or below the Hopper. A quirk of the Backpack is that flowing water does not push the Backpack. They do float in water but horizontal movement is zeroed so where you place it is where it stays unless it is pushed by a piston.
 
 # Other's Equipment
 
-Players with Backpacks equipped can be right-clicked to open their backpacks. If this is someone you don't want digging around, facing the other player or simply moving will close the menu on them.
+Players with Backpacks equipped can be right-clicked to open their Backpacks. If this is someone you don't want digging around, facing the other player or simply moving will close the menu on them.
 
 ### Armor Stands
 Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with the Backpack you have on. While it's hanging from the Armor Stand you can right click the Backpack to open it's menu. The same goes for players too. Right Clicking on a Player's back while they have a Backpack equipped will open it and you can help them reach their items (or steal them if you're quick).
 
 ### Allay
-You can also equip them to Allay! When the Allay has a backpack equipped, it will follow that player who equipped it with the backpack. The Allay will try to stay within interaction range of the player and if the player is too far it will teleport to catch up. CTRL + Right Click the Allay to equip the backpack you're wearing to it and Right Click again to open the Backpack's Menu.
+You can also equip them to Allay! When the Allay has a Backpack equipped, it will follow that player who equipped it with the Backpack. The Allay will try to stay within interaction range of the player and if the player is too far it will teleport to catch up. CTRL + Right Click the Allay to equip the Backpack you're wearing to it and Right Click again to open the Backpack's Menu.
 
 <br>
 
