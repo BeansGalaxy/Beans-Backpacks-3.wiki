@@ -37,7 +37,7 @@ Leather Backpacks can be dyed to any color, similar to Leather Armor, and the Me
 Ctrl-Click items anywhere, in chests or your Inventory, to instantly move them to the Backpack. Ctrl-Clicking a item in your Backpack, instantly moves it back out (like a shift click). Similar to Creative Mode, use Middle-Mouse on a block to search the Backpack for matching blocks, and equip them to your main-hand. Using Middle-Mouse on a item in the Inventory, pulls any matching item from the Backpack to the cursor.
 
 ### Item Pickup
-The logic behind items being added to your Inventory has been changed while using the Backpack. With one equipped, it takes _ steps to store an item with you;
+The logic behind items being added to your Inventory has been changed while using the Backpack. With one equipped, it takes 5 steps to store an item with you;
 
 1. Checks for any matching items in the Inventory and fills any incomplete stacks
 2. Checks the Backpack for matching items. If any, it stores the new item there
