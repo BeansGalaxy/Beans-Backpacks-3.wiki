@@ -20,7 +20,7 @@ This bundle holds 4 potions and is crafted with a leather and a amethyst. Holdin
 
 ### Burlap Sack
 
-This block (not a bundle) holds 16 stacks of items. This block is placed in the world and is used like a chest or barrel but does not have a fixed amount of slots. Instead this block fills up depending on the amount of each item, not the amount of items, just like the bundle. Basically a "Big Bundle Block".
+This block (not a item) holds 16 stacks of items. This block is placed in the world and is used like a chest or barrel but does not have a fixed amount of slots. Instead this block fills up depending on the count of each item, not the amount of unique items, just like the bundle. Basically a "Big Bundle Block".
 
 ### Decorated Pot
 
