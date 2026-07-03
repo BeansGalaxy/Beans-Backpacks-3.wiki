@@ -80,7 +80,7 @@ Players with Backpacks equipped can be right-clicked to open their Backpacks. If
 Holding CTRL and Right-Clicking a Armor Stand will equip that Armor Stand with the Backpack you have on. While it's hanging from the Armor Stand you can right click the Backpack to open it's menu. The same goes for players too. Right Clicking on a Player's back while they have a Backpack equipped will open it and you can help them reach their items (or steal them if you're quick).
 
 ### Allay
-You can also equip them to Allay! When the Allay has a Backpack equipped, it will follow that player who equipped it with the Backpack. The Allay will try to stay within interaction range of the player and if the player is too far it will teleport to catch up. CTRL + Right Click the Allay to equip the Backpack you're wearing to it and Right Click again to open the Backpack's Menu.
+You can also equip them to Allay! When the Allay has a Backpack equipped, it will follow that player who equipped it with the Backpack. The Allay will try to stay on the edge of the player's interaction range and if it gets very far it will teleport to catch up. CTRL + Right Click the Allay to equip the Backpack you're wearing to it and Right Click again to open the Backpack's Menu.
 
 <br>
 
