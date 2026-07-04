@@ -26,7 +26,7 @@ This mod was made with customizability in mind. All aspects of the Bundles and B
 <a href="Getting-Started#bundles"> Bundles</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#backpacks"> Backpacks</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#lunch-box"> Lunch Box</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Getting-Started#alchemy"> Alchemy</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Getting-Started#alchemy-bag"> Alchemy</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#quiver"> Quiver</a> 
 </ddd>
 
