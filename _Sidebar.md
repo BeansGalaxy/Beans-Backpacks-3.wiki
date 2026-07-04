@@ -6,6 +6,8 @@
 <a href="Getting-Started#quiver"> &ensp; &ensp; Quiver </a> <br>
 <a href="Getting-Started#alchemy-bag"> &ensp; &ensp; Alchemy Bag </a> <br>
 <a href="Getting-Started#burlap-sack"> &ensp; &ensp; Burlap Sack </a> <br>
+<a href="Getting-Started#decorated-pot"> &ensp; &ensp; Decorated Pot </a> <br>
+<a href="Getting-Started#leather-pants"> &ensp; &ensp; Leather Pants </a> <br>
 </h3></details>
 
 <h3><details><summary><a href="Getting-Started#backpacks">Backpacks</a></summary>
