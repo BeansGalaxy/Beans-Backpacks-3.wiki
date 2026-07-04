@@ -26,6 +26,10 @@ This block (not a item) holds 16 stacks of items. This block is placed in the wo
 
 Although this block is not new, the functionality has been changed. When placed the block can hold up to 2 double chests (108 stacks!) of the same item instead of typically a single stack. Right-Click with a item in your hand to insert it, Left click to remove an item. Items inserted must have matching ids but do not need matching components. As example, enchanted books with different enchantments can be stored together in this block or maybe tools with differing damage values as long as it is the same tool.
 
+### Leather Pants
+
+This vanilla item has also had it's functionality updated. With Leather Pants equipped you are given 2 stacks of storage similar to the Backpack on your legs and cannot be placed or taken off without emptying all the stored items. Items can be moved in and out with the same controls as the Backpack. While the Backpack and Leather Pants are both equipped, items automatically stored through pickup or CTRL-Click will try the Backpack first before trying any storage in the player's armor. 
+
 # Backpacks
 
 Now for the main event! If you've done any poking around in the mod so far, you might have realized the new Back Slot above the Off-Hand's Slot. This is where your Backpacks go. After equipping the Backpack, open it's Inventory by either; Right-Click, Double-Click, or CTRL + Left-Click. CTRL is your best friend for accessing the Backpack. For future reference, the CTRL key can be rebound in Options->Keybinds->Beans' Backpacks->Menu Key. In the wiki I will continue to call it CTRL.
@@ -40,10 +44,10 @@ Ctrl-Click items anywhere, in chests or your Inventory, to instantly move them t
 The logic behind items being added to your Inventory has been changed while using the Backpack. With one equipped, it takes 5 steps to store an item with you;
 
 1. Checks for any matching items in the Inventory and fills any incomplete stacks
-2. Checks the Backpack for matching items. If any, it stores the new item there
+2. Checks the Backpack, then Equipment (Leather Pants) for matching items. If any, it stores the new item there
 3. Checks any Bundle-Like items in the Inventory for matching items. If any, stores the new item there
 4. If all the checks fail, it stores the item in the Inventory
-5. If the Inventory is full, it stores items in the Backpack
+5. If the Inventory is full, it stores items in the Backpack then Equipment
 
 # Utilities
 
