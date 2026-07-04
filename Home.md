@@ -12,7 +12,7 @@ This mod was made with customizability in mind. All aspects of the Bundles and B
 <dd><h3><a href="Getting-Started"> Getting Started </h3></dd>
 <ddd>
 <a href="Getting-Started#new-items"> New Items</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="Getting-Started#back-slot"> Back Slot</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="Getting-Started#backpacks"> Back Slot</a>&nbsp;&nbsp;<a> | </a>&nbsp;
 <a href="Getting-Started#utilities"> Utilities</a>
 </ddd>
 <dd><h3><a href="Getting-Started#using-backpacks"> Using Backpacks </h3></dd>
