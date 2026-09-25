@@ -35,8 +35,9 @@
 <a href="Data-Components#item-model-predicates"> &ensp; &ensp; Item Model Predicates</a> <br>
 </h3></details>
 <h3><details><summary><a href="References">References</a></summary>
-<a href="References#creating-a-reference"> &ensp; &ensp; Creating a Reference</a> <br>
-<a href="References#ender-traits"> &ensp; &ensp; Ender Traits</a> <br>
+ &ensp; &ensp; <a href="References#creating-a-reference">Creating a Reference</a> <br>
+ &ensp; &ensp; <a href="References#ender-traits">Ender Traits</a> <br>
+ &ensp; &ensp; <a href="References#removing-a-reference">Removing A Reference</a> <br>
 </h3></details>
 <h3><details><summary><a href="Config-Options">Config Options</a></summary>
 <a href="Config-Options#server--singleplayer"> &ensp; &ensp; Server & Singleplayer</a> <br>
