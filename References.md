@@ -201,5 +201,22 @@ Lets walk though an example to make this more clear. The Lunch Box item holds 2 
 
 The Empty Ender Pouch item we've just created can now see the Traits of the reference. In order to point it to any data like Item Stacks or Fluid Amounts we'll also need a player to specify where that data is. Right-Clicking the item while holding it will create an entry for your player and allow you to start using the Ender Pouch just like the Lunch Box. Unlike the other Components in this mod, `beansbackpacks:empty_ender` only works while on the Empty Ender Pouch Item. 
 
+# Removing a Reference
+
+If you would like to outright remove references you are able to by writing your trait_id file like
+
+```
+"non":{}
+```
+
+
+The `non` traits are a blank default with no fields that acts like no traits have been given at all. For example, in the `traits.json5` config file, you are able to completely remove the traits from leather leggings by adding the line
+
+```
+
+"minecraft:leggings":{"non":{}}
+
+```
+
 
 <h3 align="right">Technical Overview<br><a href="Config-Options">Config Options</a></h3>
