@@ -40,9 +40,11 @@ This mod was made with customizability in mind. All aspects of the Bundles and B
 <a href="Data-Components#item-model-predicates"> Item Model Predicates</a>
 </ddd>
 <dd><h3><a href="References"> References </a></h3></dd>
+
 <ddd>
 <a href="References#creating-a-reference"> Creating a Reference</a>&nbsp;&nbsp;<a> | </a>&nbsp;
-<a href="References#ender-traits"> Ender Traits </a>
+<a href="References#ender-traits"> Ender Traits</a>&nbsp;&nbsp;<a> | </a>&nbsp;
+<a href="References#removing-a-reference"> Removing a Reference </a>
 </ddd>
 <dd><h3><a href="Config-Options"> Config Options</a></h3></dd>
 <ddd>
